@@ -31,7 +31,14 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       title: guide.title,
       description: guide.description,
       url: `/guides/${guide.slug}`,
-      images: [{ url: guide.image, alt: guide.imageAlt }],
+      images: [
+        {
+          url: "/og-image.png",
+          width: 1200,
+          height: 630,
+          alt: `${guide.title} - RA Estate Agent`,
+        },
+      ],
       publishedTime: guide.date,
       modifiedTime: guide.updated,
     },

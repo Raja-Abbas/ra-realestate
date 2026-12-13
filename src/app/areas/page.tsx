@@ -53,6 +53,7 @@ export const metadata: Metadata = {
     description:
       "Local property guides for Abbottabad, Mansehra, Qalandarabad, Abbottabad Tehsil, Mirpur, Jhangi Syedan and Kaghan Colony.",
     url: "/areas",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "RA Estate Agent - property consultancy in Abbottabad, Mansehra and Qalandarabad" }],
   },
 };
 

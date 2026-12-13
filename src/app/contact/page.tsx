@@ -57,6 +57,7 @@ export const metadata: Metadata = {
     description:
       "WhatsApp or call 0316 0539959. Open 24 hours, 7 days. Site visits by appointment in Abbottabad, Mansehra and Qalandarabad.",
     url: "/contact",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "RA Estate Agent - contact 0316 0539959" }],
   },
 };
 

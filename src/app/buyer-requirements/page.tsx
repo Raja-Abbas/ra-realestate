@@ -56,6 +56,7 @@ export const metadata: Metadata = {
     description:
       "Tell us your area, property type and budget so we can shortlist realistic options in Abbottabad, Mansehra and Qalandarabad.",
     url: "/buyer-requirements",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "RA Estate Agent - property consultancy in Abbottabad, Mansehra and Qalandarabad" }],
   },
 };
 

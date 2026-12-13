@@ -52,6 +52,7 @@ export const metadata: Metadata = {
     description:
       "Plain-language guides on plots, documents, valuation, commercial property and buying from abroad.",
     url: "/guides",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "RA Estate Agent - property consultancy in Abbottabad, Mansehra and Qalandarabad" }],
   },
 };
 

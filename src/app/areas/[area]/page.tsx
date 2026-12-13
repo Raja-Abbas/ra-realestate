@@ -33,7 +33,14 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       title: area.title,
       description: area.description,
       url: `/areas/${area.slug}`,
-      images: [{ url: area.image, alt: area.imageAlt }],
+      images: [
+        {
+          url: "/og-image.png",
+          width: 1200,
+          height: 630,
+          alt: `Property in ${area.name} - RA Estate Agent`,
+        },
+      ],
     },
   };
 }

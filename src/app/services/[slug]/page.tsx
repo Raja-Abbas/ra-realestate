@@ -33,7 +33,14 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       title: service.title,
       description: service.description,
       url: `/services/${service.slug}`,
-      images: [{ url: service.image, alt: service.imageAlt }],
+      images: [
+        {
+          url: "/og-image.png",
+          width: 1200,
+          height: 630,
+          alt: `${service.name} - RA Estate Agent, Abbottabad`,
+        },
+      ],
     },
   };
 }

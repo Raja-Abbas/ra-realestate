@@ -54,6 +54,7 @@ export const metadata: Metadata = {
     description:
       "Buying, selling, plots, houses, commercial property, valuation guidance, documentation support and site visits across Abbottabad, Mansehra and Qalandarabad.",
     url: "/services",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "RA Estate Agent - property services in Abbottabad, Mansehra and Qalandarabad" }],
   },
 };
 

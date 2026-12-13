@@ -56,6 +56,7 @@ export const metadata: Metadata = {
     description:
       "Honest pricing feedback, buyer matching and viewing coordination for sellers in Abbottabad, Mansehra and Qalandarabad.",
     url: "/list-your-property",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "RA Estate Agent - property consultancy in Abbottabad, Mansehra and Qalandarabad" }],
   },
 };
 

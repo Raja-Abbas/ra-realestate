@@ -62,6 +62,7 @@ export const metadata: Metadata = {
     description:
       "How we help buyers and sellers in Abbottabad, Mansehra and Qalandarabad — and what we do not promise.",
     url: "/about",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "RA Estate Agent - property consultancy in Abbottabad, Mansehra and Qalandarabad" }],
   },
 };
 

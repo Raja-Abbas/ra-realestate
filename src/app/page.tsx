@@ -84,6 +84,7 @@ export const metadata: Metadata = {
     description:
       "Buy or sell plots, houses, villas and commercial property with local guidance, site visits and document support. WhatsApp 0316 0539959.",
     url: "/",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "RA Estate Agent - property consultancy in Abbottabad, Mansehra and Qalandarabad" }],
   },
 };
 
