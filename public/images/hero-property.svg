@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration of a modern hillside home in Abbottabad</title>
+  <desc id="desc">An editorial illustration of a contemporary stone and white house on a pine-covered hillside at golden hour.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7efdf"/>
+      <stop offset="0.55" stop-color="#f2e3c6"/>
+      <stop offset="1" stop-color="#e8d3ac"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6d79a"/>
+      <stop offset="1" stop-color="#d9a95c"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fae97"/>
+      <stop offset="1" stop-color="#6d9079"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f7d63"/>
+      <stop offset="1" stop-color="#356149"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f5a43"/>
+      <stop offset="1" stop-color="#173b2c"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf7ee"/>
+      <stop offset="1" stop-color="#e6dcc9"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9b894"/>
+      <stop offset="1" stop-color="#a8956f"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3e5f58"/>
+      <stop offset="0.5" stop-color="#6e8f86"/>
+      <stop offset="1" stop-color="#2b4741"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a523c"/>
+      <stop offset="1" stop-color="#12301f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f8deab" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#f8deab" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1230" cy="250" r="230" fill="url(#glow)"/>
+  <circle cx="1230" cy="250" r="92" fill="url(#sun)" opacity="0.9"/>
+
+  <!-- distant hills -->
+  <path d="M0 545c150-95 280-70 410-120 105-40 190-95 310-80 140 18 240 92 390 74 130-16 230-80 350-58 75 14 110 50 140 86v253H0Z" fill="url(#hillFar)" opacity="0.85"/>
+  <path d="M0 640c160-70 300-40 430-92 118-47 210-92 330-64 150 35 240 110 400 96 150-13 260-66 440-16v236H0Z" fill="url(#hillMid)"/>
+
+  <!-- pines far -->
+  <g fill="#2f5a43" opacity="0.85">
+    <path d="M150 590l18-58 18 58h-11v26h-14v-26Z"/>
+    <path d="M210 570l14-46 14 46h-9v22h-10v-22Z"/>
+    <path d="M1390 560l20-64 20 64h-12v30h-16v-30Z"/>
+    <path d="M1450 585l15-50 15 50h-9v24h-12v-24Z"/>
+  </g>
+
+  <!-- house platform -->
+  <path d="M420 705c160-50 520-60 760-8l80 303H360Z" fill="url(#ground)"/>
+
+  <!-- house main volume -->
+  <g>
+    <rect x="610" y="468" width="470" height="210" rx="6" fill="url(#wall)"/>
+    <rect x="610" y="468" width="470" height="18" fill="#d8cbb2"/>
+    <!-- stone wing -->
+    <rect x="980" y="510" width="240" height="168" rx="4" fill="url(#stone)"/>
+    <rect x="980" y="510" width="240" height="12" fill="#8f7b58"/>
+    <!-- roof lines -->
+    <path d="M590 468h510l-26-30H616Z" fill="#2b3f37"/>
+    <path d="M962 510h276l-22-26H982Z" fill="#263a32"/>
+    <!-- large windows -->
+    <g fill="url(#glass)">
+      <rect x="648" y="512" width="128" height="118" rx="3"/>
+      <rect x="794" y="512" width="92" height="118" rx="3"/>
+      <rect x="904" y="512" width="128" height="118" rx="3"/>
+      <rect x="1022" y="548" width="76" height="82" rx="3"/>
+      <rect x="1116" y="548" width="76" height="82" rx="3"/>
+    </g>
+    <!-- window frames -->
+    <g stroke="#f6f1e6" stroke-width="6" fill="none" opacity="0.9">
+      <rect x="648" y="512" width="128" height="118" rx="3"/>
+      <rect x="794" y="512" width="92" height="118" rx="3"/>
+      <rect x="904" y="512" width="128" height="118" rx="3"/>
+      <rect x="1022" y="548" width="76" height="82" rx="3"/>
+      <rect x="1116" y="548" width="76" height="82" rx="3"/>
+    </g>
+    <g stroke="#f6f1e6" stroke-width="4" opacity="0.8">
+      <path d="M712 512v118M794 571h92M904 571h128M1060 548v82M1154 548v82"/>
+    </g>
+    <!-- warm interior glow -->
+    <g fill="#e8c079" opacity="0.55">
+      <rect x="664" y="528" width="44" height="34" rx="2"/>
+      <rect x="914" y="528" width="48" height="46" rx="2"/>
+      <rect x="1116" y="562" width="32" height="34" rx="2"/>
+    </g>
+    <!-- stone texture lines -->
+    <g stroke="#8f7b58" stroke-width="2" opacity="0.4">
+      <path d="M980 552h240M980 592h240M980 632h240M1060 510v168M1140 510v168"/>
+    </g>
+    <!-- door -->
+    <rect x="840" y="602" width="64" height="76" rx="2" fill="#24463a"/>
+    <circle cx="892" cy="642" r="3" fill="#d4af6a"/>
+    <!-- terrace -->
+    <rect x="580" y="676" width="680" height="14" fill="#cfc1a5"/>
+    <rect x="580" y="690" width="680" height="10" fill="#b6a684"/>
+  </g>
+
+  <!-- landscaping foreground -->
+  <path d="M0 820c190-45 330-20 470-54 150-36 250-20 400 6 170 30 330 16 520-18 80-14 150-18 210-14v260H0Z" fill="#1d412f"/>
+  <path d="M0 905c220-34 380-6 560-38 160-28 300-8 470 18 210 33 380 24 570 8v107H0Z" fill="#163426"/>
+
+  <!-- near pines -->
+  <g>
+    <g fill="#123023">
+      <path d="M180 790l34-120 34 120h-20v70h-28v-70Z"/>
+      <path d="M250 820l26-92 26 92h-15v52h-22v-52Z"/>
+      <path d="M1370 800l38-132 38 132h-22v76h-32v-76Z"/>
+      <path d="M1450 830l28-98 28 98h-16v58h-24v-58Z"/>
+    </g>
+    <g fill="#1c4130">
+      <path d="M180 760l34-120 34 120Z" opacity="0.55"/>
+      <path d="M1370 768l38-132 38 132Z" opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- pathway -->
+  <path d="M690 1000c60-70 90-120 130-170 34-43 96-74 150-80l-20 250Z" fill="#cfc1a5" opacity="0.55"/>
+  <path d="M712 1000c50-64 82-112 122-158" stroke="#f2e7d2" stroke-width="4" opacity="0.4" fill="none"/>
+
+  <!-- birds -->
+  <g stroke="#7c8a84" stroke-width="3" fill="none" opacity="0.7" stroke-linecap="round">
+    <path d="M420 300c12-10 22-10 32 0 10-10 20-10 32 0"/>
+    <path d="M510 260c9-8 17-8 25 0 8-8 16-8 25 0"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
+  <title id="t">RA Estate Agent</title>
+  <rect width="64" height="64" rx="14" fill="#0f3d2e"/>
+  <path d="M11 31.5 32 14l21 17.5" fill="none" stroke="#d4af6a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.5 30.5V50h31V30.5" fill="none" stroke="#f3ecdc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 50V37.5h10V50" fill="none" stroke="#d4af6a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

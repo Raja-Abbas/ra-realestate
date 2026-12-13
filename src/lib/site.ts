@@ -1,0 +1,64 @@
+export const SITE = {
+  name: "RA Estate Agent",
+  shortName: "RA Estate",
+  url: "https://ra-realestate.netlify.app",
+  tagline: "Property guidance you can trust",
+  description:
+    "RA Estate Agent is a real estate consultancy serving Abbottabad, Mansehra and Qalandarabad. We help buyers and sellers with residential and commercial plots, houses, villas, property viewing, market guidance and documentation support.",
+  phoneDisplay: "0316 0539959",
+  phoneE164: "+923160539959",
+  whatsappNumber: "923160539959",
+  hours: "Open 24 hours, 7 days a week",
+  hoursShort: "Open 24/7",
+  addressNote:
+    "We work by appointment and site visits. There is no walk-in office.",
+  serviceAreaLine: "Abbottabad · Mansehra · Qalandarabad",
+  foundedNote: "Serving buyers and sellers across the Abbottabad region.",
+  disclaimer:
+    "RA Estate Agent provides property facilitation and general guidance. We are not a law firm or a government registration office. Buyers and sellers should independently verify title documents and obtain legal advice before making a transaction.",
+} as const;
+
+export const whatsappDefaultMessage =
+  "Assalam o Alaikum RA Estate Agent! I would like help with a property in Abbottabad, Mansehra or Qalandarabad. Please share the details.";
+
+export function waLink(message: string = whatsappDefaultMessage): string {
+  return `https://wa.me/${SITE.whatsappNumber}?text=${encodeURIComponent(message)}`;
+}
+
+export function telLink(): string {
+  return `tel:${SITE.phoneE164}`;
+}
+
+export const PROPERTY_TYPES = [
+  "Residential plot",
+  "Commercial plot",
+  "Agricultural land",
+  "House",
+  "Villa",
+  "Commercial building or shop",
+  "Constructed building",
+  "Other / not sure",
+] as const;
+
+export const AREA_OPTIONS = [
+  "Abbottabad City",
+  "Abbottabad Tehsil",
+  "Mansehra",
+  "Qalandarabad",
+  "Mirpur, Abbottabad",
+  "Jhangi Syedan",
+  "Kaghan Colony",
+  "Other area nearby",
+] as const;
+
+export type NavItem = { href: string; label: string };
+
+export const NAV_ITEMS: NavItem[] = [
+  { href: "/services/buy-property", label: "Buy" },
+  { href: "/services/sell-property", label: "Sell" },
+  { href: "/areas", label: "Areas" },
+  { href: "/services", label: "Services" },
+  { href: "/guides", label: "Guides" },
+  { href: "/about", label: "About" },
+  { href: "/contact", label: "Contact" },
+];

@@ -1,0 +1,498 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import LeadForm from "@/components/LeadForm";
+import FaqAccordion from "@/components/FaqAccordion";
+import CtaBand from "@/components/CtaBand";
+import JsonLd from "@/components/JsonLd";
+import { faqSchema } from "@/lib/schema";
+import { AREAS } from "@/lib/areas";
+import { GUIDES } from "@/lib/guides";
+import { HOME_FAQS } from "@/lib/faqs";
+import { SERVICES } from "@/lib/services";
+import { SITE, telLink, waLink } from "@/lib/site";
+import {
+  ArrowRightIcon,
+  BuildingIcon,
+  CalendarIcon,
+  CheckIcon,
+  ClockIcon,
+  CompassIcon,
+  DocumentIcon,
+  HandshakeIcon,
+  HomeIcon,
+  KeyIcon,
+  MapPinIcon,
+  PhoneIcon,
+  PlotIcon,
+  ShieldIcon,
+  WhatsAppIcon,
+} from "@/components/icons";
+
+export const metadata: Metadata = {
+  title: { absolute: "RA Estate Agent | Property in Abbottabad, Mansehra & Qalandarabad" },
+  description:
+    "RA Estate Agent helps you buy or sell residential and commercial plots, houses, villas and buildings in Abbottabad, Mansehra and Qalandarabad. WhatsApp 0316 0539959 for site visits, market guidance and document support.",
+  keywords: [
+    "RA Estate Agent",
+    "estate agent in Abbottabad",
+    "real estate agent in Abbottabad",
+    "property dealer in Abbottabad",
+    "property consultant Abbottabad",
+    "property for sale in Abbottabad",
+    "property in Abbottabad",
+    "plots for sale in Abbottabad",
+    "residential plots Abbottabad",
+    "commercial plots Abbottabad",
+    "houses for sale in Abbottabad",
+    "villa for sale Abbottabad",
+    "land for sale Abbottabad",
+    "commercial property Abbottabad",
+    "property for sale in Mansehra",
+    "property in Mansehra",
+    "plots for sale in Mansehra",
+    "houses for sale in Mansehra",
+    "agricultural land Mansehra",
+    "commercial property Mansehra",
+    "property in Qalandarabad",
+    "plots in Qalandarabad",
+    "property in Abbottabad Tehsil",
+    "property in Mirpur Abbottabad",
+    "property in Jhangi Syedan",
+    "property in Kaghan Colony Abbottabad",
+    "buy property in Abbottabad",
+    "sell property in Abbottabad",
+    "buy plot in Abbottabad",
+    "sell plot in Abbottabad",
+    "buy house in Abbottabad",
+    "sell house in Abbottabad",
+    "property site visit Abbottabad",
+    "property valuation Abbottabad",
+    "property documents Abbottabad",
+    "property investment Abbottabad",
+    "5 marla plot Abbottabad",
+    "10 marla plot Abbottabad",
+    "1 kanal plot Abbottabad",
+    "real estate Abbottabad Khyber Pakhtunkhwa",
+    "overseas Pakistani property Abbottabad",
+    "property dealer Mansehra",
+    "property dealer Qalandarabad",
+    "trusted estate agent Abbottabad",
+  ],
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "RA Estate Agent | Property in Abbottabad, Mansehra & Qalandarabad",
+    description:
+      "Buy or sell plots, houses, villas and commercial property with local guidance, site visits and document support. WhatsApp 0316 0539959.",
+    url: "/",
+  },
+};
+
+const quickActions = [
+  {
+    href: "/services/buy-property",
+    label: "I want to buy",
+    text: "A plot, house or commercial space",
+    Icon: KeyIcon,
+  },
+  {
+    href: "/services/sell-property",
+    label: "I want to sell",
+    text: "Get buyer interest and honest feedback",
+    Icon: HandshakeIcon,
+  },
+  {
+    href: "/services/plots",
+    label: "Plots & land",
+    text: "Check access, boundaries and records",
+    Icon: PlotIcon,
+  },
+  {
+    href: "/services/commercial-property",
+    label: "Commercial",
+    text: "Shops, plazas and commercial plots",
+    Icon: BuildingIcon,
+  },
+];
+
+const serviceIcons = [
+  KeyIcon,
+  HandshakeIcon,
+  PlotIcon,
+  HomeIcon,
+  BuildingIcon,
+  CompassIcon,
+  DocumentIcon,
+  CalendarIcon,
+];
+
+const whyUs = [
+  {
+    Icon: MapPinIcon,
+    title: "Focused on this region",
+    text: "We work across Abbottabad, Mansehra and Qalandarabad, including Mirpur, Jhangi Syedan, Kaghan Colony and Abbottabad Tehsil.",
+  },
+  {
+    Icon: HandshakeIcon,
+    title: "Buyer and seller side",
+    text: "We help buyers shortlist realistically and help sellers understand what serious buyers are actually responding to.",
+  },
+  {
+    Icon: CalendarIcon,
+    title: "Site visits by appointment",
+    text: "We meet you at the property or an agreed place. There is no walk-in office, so your time is not wasted on a queue.",
+  },
+  {
+    Icon: DocumentIcon,
+    title: "Documents kept in view",
+    text: "We help you request and organise ownership, mutation and approval records — with a clear reminder to get independent legal review.",
+  },
+  {
+    Icon: WhatsAppIcon,
+    title: "WhatsApp-first communication",
+    text: "Send your requirement any time. Our listed hours are 24/7; replies are handled as soon as possible.",
+  },
+  {
+    Icon: ShieldIcon,
+    title: "No invented listings",
+    text: "We do not publish fake properties, made-up prices or guaranteed returns. Current opportunities are shared on request.",
+  },
+];
+
+const steps = [
+  {
+    title: "Share your requirement",
+    text: "Tell us the area, property type, size and budget, or the property you want to sell.",
+  },
+  {
+    title: "Review realistic options",
+    text: "We shortlist properties or buyer profiles that match — and tell you honestly when something does not fit.",
+  },
+  {
+    title: "Visit and verify",
+    text: "We arrange site visits, point out access and condition issues, and help you request the documents that matter.",
+  },
+  {
+    title: "Negotiate with clarity",
+    text: "We coordinate the offer and next steps while you keep control of the decision and your legal advisor reviews the paperwork.",
+  },
+];
+
+export default function HomePage() {
+  const featuredServices = SERVICES.slice(0, 6);
+  const featuredGuides = GUIDES.slice(0, 3);
+
+  return (
+    <>
+      <JsonLd data={faqSchema(HOME_FAQS.slice(0, 8))} />
+
+      {/* Hero */}
+      <section className="relative overflow-hidden bg-cream-100">
+        <div className="pointer-events-none absolute -left-32 top-10 h-80 w-80 rounded-full bg-brand-200/40 blur-3xl" aria-hidden />
+        <div className="pointer-events-none absolute -right-24 bottom-0 h-72 w-72 rounded-full bg-gold-300/30 blur-3xl" aria-hidden />
+        <div className="relative mx-auto grid w-full max-w-6xl gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-[1.08fr_0.92fr] lg:items-center">
+          <div>
+            <p className="eyebrow">Estate agent · Abbottabad · Mansehra · Qalandarabad</p>
+            <h1 className="mt-4 max-w-2xl font-serif text-4xl font-semibold leading-[1.05] text-brand-900 sm:text-5xl lg:text-[3.4rem]">
+              Property guidance you can trust, from enquiry to site visit.
+            </h1>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-500">
+              RA Estate Agent helps you buy or sell residential and commercial plots, houses, villas and
+              constructed buildings in the Abbottabad region — with clear communication, practical advice and
+              honest paperwork checks.
+            </p>
+
+            <div className="mt-7 flex flex-wrap items-center gap-3">
+              <a
+                href={waLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl bg-brand-700 px-5 py-3.5 text-sm font-bold text-cream-50 shadow-sm transition hover:bg-brand-800"
+              >
+                <WhatsAppIcon className="h-5 w-5" />
+                WhatsApp your requirement
+              </a>
+              <a
+                href={telLink()}
+                className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-5 py-3.5 text-sm font-bold text-brand-800 transition hover:border-brand-300"
+              >
+                <PhoneIcon className="h-4 w-4" />
+                {SITE.phoneDisplay}
+              </a>
+            </div>
+
+            <div className="mt-7 flex flex-wrap gap-x-5 gap-y-2.5 text-xs font-semibold text-ink-500">
+              <span className="inline-flex items-center gap-1.5">
+                <ClockIcon className="h-4 w-4 text-brand-500" />
+                Open 24 hours, 7 days
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <MapPinIcon className="h-4 w-4 text-brand-500" />
+                Site visits by appointment
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <CheckIcon className="h-4 w-4 text-brand-500" />
+                Direct buyer–seller coordination
+              </span>
+            </div>
+          </div>
+
+          <div className="relative">
+            <div className="overflow-hidden rounded-[2rem] border border-line bg-white shadow-[0_40px_80px_-50px_rgba(10,43,32,0.6)]">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/hero-property.svg"
+                alt="Illustration of a modern stone and white house on a pine-covered hillside"
+                className="aspect-[4/3] w-full object-cover"
+              />
+            </div>
+            <div className="absolute -left-3 top-6 rounded-xl border border-line bg-white/95 px-4 py-3 shadow-sm backdrop-blur sm:-left-6">
+              <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-ink-400">Service areas</p>
+              <p className="mt-1 text-xs font-bold text-brand-900">Abbottabad · Mansehra · Qalandarabad</p>
+            </div>
+            <div className="absolute -bottom-5 right-4 rounded-xl border border-line bg-brand-900 px-4 py-3 text-cream-50 shadow-lg sm:right-6">
+              <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-brand-300">No walk-in office</p>
+              <p className="mt-1 text-xs font-bold">We come to the property</p>
+            </div>
+          </div>
+        </div>
+
+        <div className="relative mx-auto w-full max-w-6xl px-4 pb-12 sm:px-6">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {quickActions.map(({ href, label, text, Icon }) => (
+              <Link
+                key={href}
+                href={href}
+                className="surface-card surface-card-hover group flex items-start gap-3 p-4"
+              >
+                <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700">
+                  <Icon className="h-5 w-5" />
+                </span>
+                <span>
+                  <span className="block text-sm font-bold text-brand-900">{label}</span>
+                  <span className="mt-0.5 block text-xs leading-relaxed text-ink-500">{text}</span>
+                </span>
+                <ArrowRightIcon className="ml-auto mt-1 h-4 w-4 shrink-0 text-brand-400 transition group-hover:translate-x-0.5" />
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="eyebrow">Services</p>
+            <h2 className="mt-3 font-serif text-3xl font-semibold text-brand-900 sm:text-4xl">
+              Practical help for every stage of the deal
+            </h2>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-500">
+              Whether you are starting a search, preparing a sale or checking documents, we focus on the
+              questions that actually change the outcome.
+            </p>
+          </div>
+          <Link
+            href="/services"
+            className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-4 py-2.5 text-sm font-bold text-brand-800 transition hover:border-brand-300"
+          >
+            All services
+            <ArrowRightIcon className="h-4 w-4" />
+          </Link>
+        </div>
+
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {featuredServices.map((service, index) => {
+            const Icon = serviceIcons[index] ?? KeyIcon;
+            return (
+              <Link key={service.slug} href={`/services/${service.slug}`} className="surface-card surface-card-hover group flex flex-col p-5">
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-cream-200 text-brand-700">
+                  <Icon className="h-5 w-5" />
+                </span>
+                <h3 className="mt-4 font-serif text-xl font-semibold text-brand-900">{service.name}</h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-500">{service.short}</p>
+                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-brand-700">
+                  Learn more
+                  <ArrowRightIcon className="h-4 w-4 transition group-hover:translate-x-0.5" />
+                </span>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* Areas */}
+      <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
+        <div className="rounded-3xl border border-line bg-white p-6 sm:p-8">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="eyebrow">Areas we cover</p>
+              <h2 className="mt-3 font-serif text-3xl font-semibold text-brand-900 sm:text-4xl">
+                Local knowledge, area by area
+              </h2>
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-500">
+                Each area has its own access, plot patterns and price expectations. Open a page to see what
+                buyers and sellers usually ask us.
+              </p>
+            </div>
+            <Link
+              href="/areas"
+              className="inline-flex items-center gap-2 text-sm font-bold text-brand-700 underline decoration-gold-400 decoration-2 underline-offset-4"
+            >
+              View all areas
+              <ArrowRightIcon className="h-4 w-4" />
+            </Link>
+          </div>
+
+          <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {AREAS.map((area) => (
+              <Link
+                key={area.slug}
+                href={`/areas/${area.slug}`}
+                className="group rounded-2xl border border-line bg-cream-50 p-4 transition hover:border-gold-400/60 hover:bg-white"
+              >
+                <span className="flex items-center gap-2 text-sm font-bold text-brand-900">
+                  <MapPinIcon className="h-4 w-4 text-gold-500" />
+                  {area.shortName}
+                </span>
+                <span className="mt-2 block text-xs leading-relaxed text-ink-500">
+                  {area.highlights[0]}
+                </span>
+                <span className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-brand-700">
+                  Area guide
+                  <ArrowRightIcon className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Why us */}
+      <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
+        <p className="eyebrow">Why RA Estate Agent</p>
+        <h2 className="mt-3 font-serif text-3xl font-semibold text-brand-900 sm:text-4xl">
+          Straight answers, not sales pressure
+        </h2>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {whyUs.map(({ Icon, title, text }) => (
+            <div key={title} className="surface-card p-5">
+              <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brand-100 text-brand-700">
+                <Icon className="h-5 w-5" />
+              </span>
+              <h3 className="mt-4 font-serif text-lg font-semibold text-brand-900">{title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-ink-500">{text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Process + lead form */}
+      <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
+        <div className="grid gap-8 lg:grid-cols-[1fr_0.95fr] lg:items-start">
+          <div>
+            <p className="eyebrow">How it works</p>
+            <h2 className="mt-3 font-serif text-3xl font-semibold text-brand-900 sm:text-4xl">
+              Four steps, no guesswork
+            </h2>
+            <ol className="mt-7 space-y-4">
+              {steps.map((step, index) => (
+                <li key={step.title} className="flex gap-4 rounded-2xl border border-line bg-white p-5">
+                  <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-900 text-sm font-bold text-gold-300">
+                    {index + 1}
+                  </span>
+                  <div>
+                    <h3 className="text-base font-bold text-brand-900">{step.title}</h3>
+                    <p className="mt-1 text-sm leading-relaxed text-ink-500">{step.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <div className="mt-6 flex items-start gap-3 rounded-2xl border border-gold-400/40 bg-gold-300/15 p-4 text-xs leading-relaxed text-ink-700">
+              <ShieldIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold-700" />
+              <p>
+                We provide property facilitation and general guidance, not legal certification or official
+                valuation. Always verify title documents and take independent legal advice before paying.
+              </p>
+            </div>
+          </div>
+
+          <LeadForm
+            heading="Start with your requirement"
+            intro="Fill this in and we will open WhatsApp with your details ready to send. No account, no stored form data."
+            context="Homepage"
+            submitLabel="Send requirement on WhatsApp"
+          />
+        </div>
+      </section>
+
+      {/* Guides */}
+      <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="eyebrow">Guides</p>
+            <h2 className="mt-3 font-serif text-3xl font-semibold text-brand-900 sm:text-4xl">
+              Read before you commit
+            </h2>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-500">
+              Practical, plain-language guides on plots, documents, valuation and buying from abroad.
+            </p>
+          </div>
+          <Link
+            href="/guides"
+            className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-4 py-2.5 text-sm font-bold text-brand-800 transition hover:border-brand-300"
+          >
+            All guides
+            <ArrowRightIcon className="h-4 w-4" />
+          </Link>
+        </div>
+
+        <div className="mt-8 grid gap-4 md:grid-cols-3">
+          {featuredGuides.map((guide) => (
+            <Link key={guide.slug} href={`/guides/${guide.slug}`} className="surface-card surface-card-hover group overflow-hidden">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={guide.image} alt={guide.imageAlt} className="aspect-[16/10] w-full object-cover" />
+              <div className="p-5">
+                <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-gold-600">
+                  {guide.category} · {guide.readTime}
+                </p>
+                <h3 className="mt-2 font-serif text-lg font-semibold leading-snug text-brand-900">
+                  {guide.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink-500">{guide.excerpt}</p>
+                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-brand-700">
+                  Read guide
+                  <ArrowRightIcon className="h-4 w-4 transition group-hover:translate-x-0.5" />
+                </span>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
+        <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
+          <div>
+            <p className="eyebrow">Questions</p>
+            <h2 className="mt-3 font-serif text-3xl font-semibold text-brand-900 sm:text-4xl">
+              What clients ask us first
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-ink-500">
+              Still unsure about something? Send a WhatsApp message — a short question is enough to start.
+            </p>
+            <Link
+              href="/faq"
+              className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-brand-700 underline decoration-gold-400 decoration-2 underline-offset-4"
+            >
+              Read all FAQs
+              <ArrowRightIcon className="h-4 w-4" />
+            </Link>
+          </div>
+          <FaqAccordion faqs={HOME_FAQS.slice(0, 8)} />
+        </div>
+      </section>
+
+      <CtaBand />
+    </>
+  );
+}

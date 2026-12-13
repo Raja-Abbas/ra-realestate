@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration of a surveyed residential plot with mountain views</title>
+  <desc id="desc">An editorial illustration of a marked residential land plot in a green hilly area.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6eedd"/>
+      <stop offset="1" stop-color="#e6d1a8"/>
+    </linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#92af98"/>
+      <stop offset="1" stop-color="#6f9179"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4c7a60"/>
+      <stop offset="1" stop-color="#2f5b43"/>
+    </linearGradient>
+    <linearGradient id="plot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9c79f"/>
+      <stop offset="0.6" stop-color="#c8b184"/>
+      <stop offset="1" stop-color="#b39a6a"/>
+    </linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a523c"/>
+      <stop offset="1" stop-color="#12301f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="930" cy="190" r="74" fill="#e5be7c" opacity="0.85"/>
+  <circle cx="930" cy="190" r="150" fill="#e5be7c" opacity="0.14"/>
+
+  <path d="M0 470c130-80 240-58 360-104 110-42 200-78 330-52 120 24 210 82 330 66 80-10 140-38 180-58v244H0Z" fill="url(#far)"/>
+  <path d="M0 585c150-62 270-42 400-86 120-40 230-66 360-36 120 28 210 74 320 60 50-6 90-20 120-32v224H0Z" fill="url(#mid)"/>
+
+  <g fill="#264b37">
+    <path d="M130 520l22-74 22 74h-13v34h-18v-34Z"/>
+    <path d="M190 545l17-58 17 58h-10v28h-14v-28Z"/>
+    <path d="M1040 520l24-80 24 80h-14v38h-20v-38Z"/>
+    <path d="M990 548l16-54 16 54h-9v26h-14v-26Z"/>
+  </g>
+
+  <path d="M0 720c160-30 300-8 440-36 140-28 280-16 430 10 120 22 230 16 330 2v204H0Z" fill="url(#near)"/>
+
+  <!-- plot -->
+  <path d="M210 690l330-58 470 42-120 178-560 46Z" fill="url(#plot)"/>
+  <path d="M210 690l330-58 470 42-120 178-560 46Z" fill="none" stroke="#f4ead5" stroke-width="5"/>
+  <path d="M210 690l120 208M540 632l-90 230M1010 674l-120 178" stroke="#f4ead5" stroke-width="3" stroke-dasharray="10 9" opacity="0.65" fill="none"/>
+
+  <!-- corner markers -->
+  <g>
+    <rect x="199" y="676" width="22" height="26" rx="3" fill="#0f3d2e"/>
+    <rect x="529" y="618" width="22" height="26" rx="3" fill="#0f3d2e"/>
+    <rect x="999" y="660" width="22" height="26" rx="3" fill="#0f3d2e"/>
+    <rect x="835" y="838" width="22" height="26" rx="3" fill="#0f3d2e"/>
+    <g fill="#d4af6a">
+      <circle cx="210" cy="689" r="4"/>
+      <circle cx="540" cy="631" r="4"/>
+      <circle cx="1010" cy="673" r="4"/>
+      <circle cx="846" cy="851" r="4"/>
+    </g>
+  </g>
+
+  <!-- survey pegs -->
+  <g stroke="#f4ead5" stroke-width="4" stroke-linecap="round">
+    <path d="M380 700v-46M760 690v-46M600 790v-46"/>
+  </g>
+  <g fill="#d4af6a">
+    <path d="M380 654l-16 18h32Z"/>
+    <path d="M760 644l-16 18h32Z"/>
+    <path d="M600 744l-16 18h32Z"/>
+  </g>
+
+  <!-- pathway to plot -->
+  <path d="M620 900c-8-60 14-96 52-132 26-24 52-44 74-70" stroke="#cdb68b" stroke-width="34" fill="none" opacity="0.5" stroke-linecap="round"/>
+
+  <g fill="#173829">
+    <path d="M80 810l28-96 28 96h-17v52h-22v-52Z"/>
+    <path d="M1060 800l30-104 30 104h-18v56h-24v-56Z"/>
+  </g>
+  <g stroke="#6f8f79" stroke-width="3" fill="none" opacity="0.7" stroke-linecap="round">
+    <path d="M280 260c11-9 21-9 31 0 10-9 19-9 30 0"/>
+    <path d="M360 224c8-7 16-7 23 0 7-7 15-7 23 0"/>
+  </g>
+</svg>

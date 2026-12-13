@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration of a modern villa with a garden</title>
+  <desc id="desc">An editorial illustration of a premium modern house with warm stone, glass windows and landscaped lawn.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f1e2"/>
+      <stop offset="1" stop-color="#ead8b8"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fa089"/>
+      <stop offset="1" stop-color="#5d8068"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fcf8f0"/>
+      <stop offset="1" stop-color="#e8deca"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c7b28b"/>
+      <stop offset="1" stop-color="#a48c63"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#46655d"/>
+      <stop offset="0.5" stop-color="#7d9a90"/>
+      <stop offset="1" stop-color="#2f4a43"/>
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f7d5e"/>
+      <stop offset="1" stop-color="#2d563c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="230" cy="180" r="96" fill="#e8c583" opacity="0.5"/>
+
+  <path d="M0 485c130-66 240-42 360-88 120-46 220-72 340-40 120 32 220 92 340 74 70-11 120-32 160-52v212H0Z" fill="url(#hill)"/>
+
+  <g fill="#2c523b">
+    <path d="M80 520l24-82 24 82h-14v40h-20v-40Z"/>
+    <path d="M150 545l18-62 18 62h-10v28h-16v-28Z"/>
+    <path d="M1080 520l26-88 26 88h-15v42h-22v-42Z"/>
+    <path d="M1020 548l17-58 17 58h-10v26h-14v-26Z"/>
+  </g>
+
+  <path d="M0 726c180-26 330 0 500-28 170-28 330-18 700 20v182H0Z" fill="url(#lawn)"/>
+
+  <!-- villa -->
+  <g>
+    <rect x="300" y="420" width="600" height="250" rx="5" fill="url(#wall)"/>
+    <rect x="790" y="462" width="250" height="208" rx="5" fill="url(#stone)"/>
+    <rect x="790" y="462" width="250" height="12" fill="#8f7b58"/>
+    <path d="M282 420h636l-26-32H308Z" fill="#2b3f37"/>
+    <path d="M770 462h292l-24-28H792Z" fill="#263a32"/>
+
+    <g fill="url(#glass)">
+      <rect x="338" y="468" width="108" height="126" rx="3"/>
+      <rect x="462" y="468" width="70" height="126" rx="3"/>
+      <rect x="548" y="468" width="116" height="126" rx="3"/>
+      <rect x="680" y="468" width="160" height="126" rx="3"/>
+    </g>
+    <g stroke="#f7f2e8" stroke-width="6" fill="none">
+      <rect x="338" y="468" width="108" height="126" rx="3"/>
+      <rect x="462" y="468" width="70" height="126" rx="3"/>
+      <rect x="548" y="468" width="116" height="126" rx="3"/>
+      <rect x="680" y="468" width="160" height="126" rx="3"/>
+    </g>
+    <g stroke="#f7f2e8" stroke-width="4" opacity="0.8">
+      <path d="M392 468v126M462 531h70M548 531h116M680 531h160M760 468v126"/>
+    </g>
+    <g fill="#e8c079" opacity="0.55">
+      <rect x="354" y="484" width="40" height="38" rx="2"/>
+      <rect x="696" y="484" width="54" height="44" rx="2"/>
+    </g>
+
+    <rect x="830" y="520" width="82" height="92" rx="3" fill="url(#glass)"/>
+    <rect x="936" y="520" width="82" height="92" rx="3" fill="url(#glass)"/>
+    <g stroke="#f7f2e8" stroke-width="5" fill="none">
+      <rect x="830" y="520" width="82" height="92" rx="3"/>
+      <rect x="936" y="520" width="82" height="92" rx="3"/>
+    </g>
+    <g stroke="#8f7b58" stroke-width="2" opacity="0.4">
+      <path d="M790 555h250M790 610h250M900 462v208"/>
+    </g>
+
+    <rect x="576" y="566" width="72" height="104" rx="3" fill="#22443a"/>
+    <circle cx="636" cy="618" r="3" fill="#d4af6a"/>
+
+    <rect x="280" y="670" width="780" height="14" fill="#d4c5a8"/>
+    <rect x="280" y="684" width="780" height="10" fill="#baa986"/>
+  </g>
+
+  <!-- driveway and garden -->
+  <path d="M520 900c10-72 28-128 90-170 52-34 120-50 180-52l30 222Z" fill="#d8c8a8" opacity="0.8"/>
+  <path d="M560 900c10-62 28-110 82-148" stroke="#f2e7d2" stroke-width="3" opacity="0.5" fill="none"/>
+  <g fill="#1f4631">
+    <circle cx="300" cy="760" r="62"/>
+    <circle cx="250" cy="792" r="48"/>
+    <circle cx="1010" cy="752" r="56"/>
+    <circle cx="1062" cy="786" r="42"/>
+  </g>
+  <g fill="#2c573d">
+    <circle cx="300" cy="748" r="42"/>
+    <circle cx="1010" cy="740" r="38"/>
+  </g>
+  <!-- foreground planting -->
+  <g stroke="#3f6d4f" stroke-width="5" stroke-linecap="round" opacity="0.9">
+    <path d="M160 900v-46M190 900v-62M220 900v-40M980 900v-54M1010 900v-70M1040 900v-44"/>
+  </g>
+  <g stroke="#7c8a84" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round">
+    <path d="M840 250c10-8 19-8 28 0 9-8 18-8 28 0"/>
+  </g>
+</svg>

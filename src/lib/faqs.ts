@@ -1,0 +1,63 @@
+export type Faq = { q: string; a: string };
+
+export const HOME_FAQS: Faq[] = [
+  {
+    q: "What does RA Estate Agent do?",
+    a: "We help buyers and sellers with residential and commercial plots, houses, villas and constructed buildings in Abbottabad, Mansehra and Qalandarabad. Our work includes requirement discussions, property shortlisting, site visits, market guidance, negotiation support and help organising the documents a deal needs.",
+  },
+  {
+    q: "Which areas do you cover?",
+    a: "Our main service areas are Abbottabad, Mansehra and Qalandarabad, including Abbottabad Tehsil, Mirpur, Jhangi Syedan and Kaghan Colony. If a property is nearby, message us with the exact location and we will confirm whether we can assist.",
+  },
+  {
+    q: "Do you have a physical office?",
+    a: "We work by appointment and site visits rather than running a walk-in office. This keeps the focus on the property and the client. Meetings can be arranged at the property or another mutually agreed place.",
+  },
+  {
+    q: "What are your opening hours?",
+    a: "Our listed hours are 24 hours a day, 7 days a week. You can send a WhatsApp message at any time. Replies are handled as soon as possible, and site visits are scheduled around availability.",
+  },
+  {
+    q: "Do you charge buyers a fee?",
+    a: "Any commission or service charge is explained before you engage us. The amount depends on the property and the scope of work, so there are no hidden deductions later.",
+  },
+  {
+    q: "Can you help overseas Pakistanis?",
+    a: "Yes. We can share photos, arrange a live video walkthrough, coordinate a local visit and keep you updated. Legal verification, payment decisions and any power-of-attorney arrangements should be handled independently with your lawyer.",
+  },
+  {
+    q: "Do you guarantee that a property is legally clear?",
+    a: "No. We help you request and organise documents and ask the right questions, but only the relevant government offices and your legal advisor can confirm title and encumbrances. Always complete independent due diligence.",
+  },
+  {
+    q: "Can I sell my property through RA Estate Agent?",
+    a: "Yes. Send the location, property type, approximate size, expected price and available documents. We will discuss the current buyer interest and, if you want to proceed, start matching serious buyers and arranging viewings.",
+  },
+  {
+    q: "Do you publish property listings with prices?",
+    a: "We do not display unverified listings or invented prices. Current opportunities are shared on request based on your requirement, with the details the seller has authorised us to share.",
+  },
+  {
+    q: "How do I start?",
+    a: "Send a WhatsApp message with your name, the area you are interested in, whether you want to buy or sell, and your approximate budget or expected price. We will take it from there.",
+  },
+];
+
+export const CONTACT_FAQS: Faq[] = [
+  {
+    q: "How quickly will I get a reply?",
+    a: "Messages are handled as soon as possible during the day. Our listed hours are 24/7, but that does not mean an instant reply at every moment. For urgent matters, call the number directly.",
+  },
+  {
+    q: "Can we meet at the property?",
+    a: "Yes. Site visits are by appointment and can be arranged at the property or another agreed meeting point.",
+  },
+  {
+    q: "Do you cover areas outside Abbottabad, Mansehra and Qalandarabad?",
+    a: "Our focus is those three areas, including nearby localities. Send the exact location and we will confirm whether we can help directly.",
+  },
+  {
+    q: "Is my information stored on the website?",
+    a: "No. The forms on this website open WhatsApp with a prepared message on your device. The website does not store your details in a database.",
+  },
+];

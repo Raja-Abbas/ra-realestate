@@ -1,0 +1,189 @@
+import { SITE } from "@/lib/site";
+import type { Area } from "@/lib/areas";
+import type { Service } from "@/lib/services";
+import type { Guide } from "@/lib/guides";
+import type { Faq } from "@/lib/faqs";
+
+const abs = (path: string) => `${SITE.url}${path}`;
+
+const AREA_SERVED = [
+  { "@type": "City", name: "Abbottabad" },
+  { "@type": "AdministrativeArea", name: "Abbottabad Tehsil" },
+  { "@type": "City", name: "Mansehra" },
+  { "@type": "City", name: "Qalandarabad" },
+  { "@type": "Place", name: "Mirpur, Abbottabad" },
+  { "@type": "Place", name: "Jhangi Syedan, Abbottabad" },
+  { "@type": "Place", name: "Kaghan Colony, Abbottabad" },
+];
+
+export function realEstateAgentSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "@id": `${SITE.url}/#organization`,
+    name: SITE.name,
+    alternateName: "RA Estate Agent Abbottabad",
+    url: SITE.url,
+    description: SITE.description,
+    telephone: SITE.phoneE164,
+    image: abs("/images/hero-property.svg"),
+    logo: abs("/logo.svg"),
+    areaServed: AREA_SERVED,
+    serviceArea: AREA_SERVED,
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+      ],
+      opens: "00:00",
+      closes: "23:59",
+    },
+    availableLanguage: ["English", "Urdu"],
+    knowsAbout: [
+      "Residential plots",
+      "Commercial plots",
+      "Houses and villas",
+      "Commercial property",
+      "Property documentation",
+      "Property valuation guidance",
+      "Property site visits",
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Property services",
+      itemListElement: [
+        "Buying property",
+        "Selling property",
+        "Residential and commercial plots",
+        "Houses and villas",
+        "Commercial property",
+        "Property valuation guidance",
+        "Documentation support",
+        "Property site visits",
+      ].map((name) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name },
+      })),
+    },
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: SITE.phoneE164,
+      contactType: "sales",
+      areaServed: "PK",
+      availableLanguage: ["English", "Urdu"],
+    },
+  };
+}
+
+export function websiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE.url}/#website`,
+    name: SITE.name,
+    url: SITE.url,
+    description: SITE.description,
+    publisher: { "@id": `${SITE.url}/#organization` },
+    inLanguage: "en-PK",
+  };
+}
+
+export function breadcrumbSchema(items: { name: string; href: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: abs(item.href),
+    })),
+  };
+}
+
+export function faqSchema(faqs: Faq[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: { "@type": "Answer", text: faq.a },
+    })),
+  };
+}
+
+export function serviceSchema(service: Service) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": abs(`/services/${service.slug}#service`),
+    name: service.h1,
+    serviceType: service.name,
+    description: service.description,
+    url: abs(`/services/${service.slug}`),
+    image: abs(service.image),
+    provider: { "@id": `${SITE.url}/#organization` },
+    areaServed: AREA_SERVED,
+    audience: service.audience.map((name) => ({
+      "@type": "Audience",
+      audienceType: name,
+    })),
+  };
+}
+
+export function areaSchema(area: Area) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": abs(`/areas/${area.slug}#service`),
+    name: `Property services in ${area.name}`,
+    serviceType: "Real estate property buying and selling support",
+    description: area.description,
+    url: abs(`/areas/${area.slug}`),
+    provider: { "@id": `${SITE.url}/#organization` },
+    areaServed: { "@type": "Place", name: area.name },
+  };
+}
+
+export function placeSchema(area: Area) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Place",
+    "@id": abs(`/areas/${area.slug}#place`),
+    name: area.name,
+    description: area.description,
+    url: abs(`/areas/${area.slug}`),
+    containedInPlace: {
+      "@type": "AdministrativeArea",
+      name: "Abbottabad District, Khyber Pakhtunkhwa, Pakistan",
+    },
+  };
+}
+
+export function articleSchema(guide: Guide) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": abs(`/guides/${guide.slug}#article`),
+    headline: guide.h1,
+    description: guide.description,
+    image: abs(guide.image),
+    datePublished: guide.date,
+    dateModified: guide.updated,
+    inLanguage: "en-PK",
+    author: {
+      "@type": "Organization",
+      name: SITE.name,
+      url: SITE.url,
+    },
+    publisher: { "@id": `${SITE.url}/#organization` },
+    mainEntityOfPage: abs(`/guides/${guide.slug}`),
+  };
+}

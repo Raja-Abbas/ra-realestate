@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration of a modern commercial plaza</title>
+  <desc id="desc">An editorial illustration of a small modern commercial building with glass shopfronts on a tree-lined street.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f0e1"/>
+      <stop offset="1" stop-color="#e7d5b3"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#54736c"/>
+      <stop offset="0.45" stop-color="#92aaa1"/>
+      <stop offset="1" stop-color="#38564f"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cbb690"/>
+      <stop offset="1" stop-color="#a68e66"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf7ee"/>
+      <stop offset="1" stop-color="#e6dcc8"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d847f"/>
+      <stop offset="1" stop-color="#565d59"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+
+  <!-- distant buildings -->
+  <g fill="#b9c6ba">
+    <rect x="0" y="360" width="130" height="220"/>
+    <rect x="140" y="410" width="90" height="170"/>
+    <rect x="980" y="380" width="120" height="200"/>
+    <rect x="1110" y="420" width="90" height="160"/>
+  </g>
+  <g fill="#a3b3a6" opacity="0.7">
+    <rect x="20" y="390" width="24" height="24"/>
+    <rect x="62" y="390" width="24" height="24"/>
+    <rect x="20" y="432" width="24" height="24"/>
+    <rect x="1000" y="410" width="26" height="26"/>
+    <rect x="1046" y="410" width="26" height="26"/>
+  </g>
+
+  <!-- main plaza -->
+  <g>
+    <rect x="250" y="250" width="700" height="330" rx="4" fill="url(#wall)"/>
+    <rect x="250" y="250" width="700" height="18" fill="#d8cbb2"/>
+    <path d="M232 250h736l-24-30H256Z" fill="#2b3f37"/>
+    <rect x="250" y="268" width="700" height="6" fill="#bd8f43" opacity="0.8"/>
+
+    <!-- third floor windows -->
+    <g fill="url(#glass)">
+      <rect x="290" y="298" width="84" height="58" rx="2"/>
+      <rect x="394" y="298" width="84" height="58" rx="2"/>
+      <rect x="498" y="298" width="84" height="58" rx="2"/>
+      <rect x="602" y="298" width="84" height="58" rx="2"/>
+      <rect x="706" y="298" width="84" height="58" rx="2"/>
+      <rect x="810" y="298" width="84" height="58" rx="2"/>
+    </g>
+    <g stroke="#f7f2e8" stroke-width="4" fill="none">
+      <rect x="290" y="298" width="84" height="58" rx="2"/>
+      <rect x="394" y="298" width="84" height="58" rx="2"/>
+      <rect x="498" y="298" width="84" height="58" rx="2"/>
+      <rect x="602" y="298" width="84" height="58" rx="2"/>
+      <rect x="706" y="298" width="84" height="58" rx="2"/>
+      <rect x="810" y="298" width="84" height="58" rx="2"/>
+    </g>
+
+    <!-- second floor -->
+    <g fill="url(#glass)">
+      <rect x="290" y="382" width="124" height="76" rx="2"/>
+      <rect x="432" y="382" width="124" height="76" rx="2"/>
+      <rect x="574" y="382" width="124" height="76" rx="2"/>
+      <rect x="716" y="382" width="178" height="76" rx="2"/>
+    </g>
+    <g stroke="#f7f2e8" stroke-width="5" fill="none">
+      <rect x="290" y="382" width="124" height="76" rx="2"/>
+      <rect x="432" y="382" width="124" height="76" rx="2"/>
+      <rect x="574" y="382" width="124" height="76" rx="2"/>
+      <rect x="716" y="382" width="178" height="76" rx="2"/>
+    </g>
+
+    <!-- ground floor shopfronts -->
+    <g fill="url(#glass)">
+      <rect x="278" y="486" width="150" height="94" rx="2"/>
+      <rect x="444" y="486" width="150" height="94" rx="2"/>
+      <rect x="610" y="486" width="150" height="94" rx="2"/>
+      <rect x="776" y="486" width="150" height="94" rx="2"/>
+    </g>
+    <g fill="#22443a">
+      <rect x="278" y="486" width="150" height="12"/>
+      <rect x="444" y="486" width="150" height="12"/>
+      <rect x="610" y="486" width="150" height="12"/>
+      <rect x="776" y="486" width="150" height="12"/>
+    </g>
+    <g stroke="#f7f2e8" stroke-width="4" opacity="0.6">
+      <path d="M428 486v94M594 486v94M760 486v94M926 486v94"/>
+    </g>
+
+    <!-- awning -->
+    <path d="M250 462h700l-14 24H264Z" fill="#bd8f43" opacity="0.9"/>
+    <g stroke="#9c7132" stroke-width="2" opacity="0.5">
+      <path d="M320 462v24M390 462v24M460 462v24M530 462v24M600 462v24M670 462v24M740 462v24M810 462v24M880 462v24"/>
+    </g>
+
+    <!-- stone base -->
+    <rect x="250" y="580" width="700" height="26" fill="url(#stone)"/>
+    <g stroke="#8f7b58" stroke-width="2" opacity="0.4">
+      <path d="M250 592h700M330 580v26M450 580v26M570 580v26M690 580v26M810 580v26M930 580v26"/>
+    </g>
+  </g>
+
+  <!-- street -->
+  <path d="M0 640h1200v260H0Z" fill="url(#road)"/>
+  <path d="M0 660h1200" stroke="#a8ada9" stroke-width="6" opacity="0.7"/>
+  <g stroke="#e9e3d3" stroke-width="25" stroke-linecap="round" opacity="0.6">
+    <path d="M120 800h180"/>
+    <path d="M430 800h180"/>
+    <path d="M740 800h180"/>
+    <path d="M1050 800h120"/>
+  </g>
+  <path d="M0 900h1200" stroke="#4a504c" stroke-width="14"/>
+  <!-- sidewalk -->
+  <path d="M0 620h1200v22H0Z" fill="#cfc6b4"/>
+  <path d="M0 642h1200v22H0Z" fill="#bdb3a0"/>
+
+  <!-- trees -->
+  <g>
+    <rect x="130" y="560" width="12" height="90" fill="#5b4630"/>
+    <circle cx="136" cy="520" r="62" fill="#2c573d"/>
+    <circle cx="100" cy="548" r="44" fill="#37694a"/>
+    <circle cx="172" cy="548" r="44" fill="#37694a"/>
+    <rect x="1050" y="560" width="12" height="90" fill="#5b4630"/>
+    <circle cx="1056" cy="520" r="62" fill="#2c573d"/>
+    <circle cx="1020" cy="548" r="44" fill="#37694a"/>
+    <circle cx="1092" cy="548" r="44" fill="#37694a"/>
+  </g>
+
+  <!-- car -->
+  <g>
+    <path d="M760 810c10-30 34-46 70-46h70c34 0 56 16 66 46l24 10v28H736v-28Z" fill="#173b2c"/>
+    <path d="M800 782h100l16 28H782Z" fill="#9fb5ab"/>
+    <circle cx="792" cy="850" r="22" fill="#1b2a24"/>
+    <circle cx="950" cy="850" r="22" fill="#1b2a24"/>
+    <circle cx="792" cy="850" r="9" fill="#8f9a94"/>
+    <circle cx="950" cy="850" r="9" fill="#8f9a94"/>
+  </g>
+</svg>
