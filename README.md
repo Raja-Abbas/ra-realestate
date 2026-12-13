@@ -49,6 +49,7 @@ src/lib/guides.ts            6 long-form property guides
 src/lib/faqs.ts              shared FAQ sets
 src/lib/schema.ts            JSON-LD builders
 scripts/check-encoding.mjs   mojibake guard for source and built HTML
+scripts/indexnow.mjs         submits built sitemap URLs to IndexNow (Bing/Yandex)
 public/images/*.svg          original branded illustrations
 ```
 
