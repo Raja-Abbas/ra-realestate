@@ -6,7 +6,7 @@ import FaqAccordion from "@/components/FaqAccordion";
 import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
 import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
-import { CONTACT_FAQS, HOME_FAQS } from "@/lib/faqs";
+import { CONTACT_FAQS, HOME_FAQS, URDU_FAQS } from "@/lib/faqs";
 import { ArrowRightIcon } from "@/components/icons";
 
 export const metadata: Metadata = {
@@ -187,6 +187,12 @@ export default function FaqPage() {
           </div>
         </aside>
       </div>
+
+      <section className="mx-auto mt-14 w-full max-w-6xl px-4 sm:px-6">
+        <h2 className="font-serif text-2xl font-semibold text-brand-900 sm:text-3xl">??? ?????? (Urdu / English)</h2>
+        <p className="mt-2 text-sm text-ink-500">?? ???? ?? ??????? ??? ???? ??? ?? ???? ???? You can message us in Urdu or English.</p>
+        <FaqAccordion faqs={URDU_FAQS} className="mt-5" />
+      </section>
 
       <CtaBand />
     </>

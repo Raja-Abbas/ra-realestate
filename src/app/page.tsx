@@ -7,7 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import { faqSchema, webPageSchema } from "@/lib/schema";
 import { AREAS } from "@/lib/areas";
 import { GUIDES } from "@/lib/guides";
-import { HOME_FAQS } from "@/lib/faqs";
+import { HOME_FAQS, URDU_FAQS } from "@/lib/faqs";
 import { SERVICES } from "@/lib/services";
 import { SITE, telLink, waLink } from "@/lib/site";
 import {
@@ -199,7 +199,7 @@ export default function HomePage() {
               "Buy or sell plots, houses, villas and commercial property in Abbottabad, Mansehra and Qalandarabad with local guidance, site visits and document support.",
             path: "/",
           }),
-          faqSchema(HOME_FAQS.slice(0, 8)),
+          faqSchema([...HOME_FAQS.slice(0, 8), ...URDU_FAQS]),
         ]}
       />
 
@@ -600,6 +600,11 @@ export default function HomePage() {
             </Link>
           </div>
           <FaqAccordion faqs={HOME_FAQS.slice(0, 8)} />
+        </div>
+        <div className="mt-10">
+          <h3 className="font-serif text-2xl font-semibold text-brand-900">??? ?????? (Urdu FAQs)</h3>
+          <p className="mt-2 text-sm text-ink-500">Simple answers in Urdu and English for common property questions.</p>
+          <FaqAccordion faqs={URDU_FAQS} className="mt-5" />
         </div>
       </section>
 
