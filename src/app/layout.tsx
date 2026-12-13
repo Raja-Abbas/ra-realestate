@@ -80,6 +80,9 @@ export const metadata: Metadata = {
   authors: [{ name: SITE.name, url: SITE.url }],
   creator: SITE.name,
   publisher: SITE.name,
+  verification: {
+    google: "63Sl9ZgPb0sqPgw74dph6U8MaWrYhhuG6ZG_YjTmpjs",
+  },
   alternates: {
     canonical: "/",
   },
