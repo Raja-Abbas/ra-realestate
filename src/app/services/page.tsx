@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
 import PageHero from "@/components/PageHero";
 import JsonLd from "@/components/JsonLd";
-import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqSchema, itemListSchema, webPageSchema } from "@/lib/schema";
 import { SERVICES } from "@/lib/services";
 import { AREAS } from "@/lib/areas";
 import { ArrowRightIcon, CheckIcon, CloseIcon, DocumentIcon, MapPinIcon } from "@/components/icons";
@@ -77,6 +77,7 @@ export default function ServicesPage() {
               "Buying, selling, plots, houses, commercial property, valuation guidance, documentation support and site visits across Abbottabad, Mansehra and Qalandarabad.",
             path: "/services",
           }),
+          itemListSchema(SERVICES.map((s)=>({name:s.name, url:`/services/${s.slug}`}))),
           breadcrumbSchema([
             { name: "Home", href: "/" },
             { name: "Services", href: "/services" },

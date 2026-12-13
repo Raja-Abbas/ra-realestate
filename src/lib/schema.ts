@@ -99,6 +99,19 @@ export function websiteSchema() {
   };
 }
 
+export function itemListSchema(items: { name: string; url: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      url: abs(item.url),
+    })),
+  };
+}
+
 export function webPageSchema({
   name,
   description,

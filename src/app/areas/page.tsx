@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
 import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
-import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqSchema, itemListSchema, webPageSchema } from "@/lib/schema";
 import { AREAS } from "@/lib/areas";
 import { ArrowRightIcon, ClockIcon, MapPinIcon, ShieldIcon } from "@/components/icons";
 
@@ -68,6 +68,7 @@ export default function AreasPage() {
               "Local property guides for Abbottabad, Mansehra, Qalandarabad, Abbottabad Tehsil, Mirpur, Jhangi Syedan and Kaghan Colony.",
             path: "/areas",
           }),
+          itemListSchema(AREAS.map((a)=>({name:`Property in ${a.name}`, url:`/areas/${a.slug}`}))),
           breadcrumbSchema([
             { name: "Home", href: "/" },
             { name: "Areas", href: "/areas" },

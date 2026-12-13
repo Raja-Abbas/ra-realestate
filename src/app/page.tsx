@@ -402,6 +402,28 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Property types */}
+      <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
+        <p className="eyebrow">Plots, houses & commercial property</p>
+        <h2 className="mt-3 font-serif text-3xl font-semibold text-brand-900 sm:text-4xl">Buy or sell the property type you need</h2>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-500">From residential plots and family houses to shops, plazas and commercial land ? we help you take the next step with a site visit and document checklist.</p>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { href: "/services/plots", title: "Plots & land", text: "Residential, commercial and agricultural plots in Abbottabad, Mansehra and Qalandarabad.", Icon: PlotIcon },
+            { href: "/services/houses-villas", title: "Houses & villas", text: "Buy or sell family homes, villas and constructed houses with practical guidance.", Icon: HomeIcon },
+            { href: "/services/commercial-property", title: "Commercial property", text: "Shops, plazas, offices and commercial buildings for buyers and sellers.", Icon: BuildingIcon },
+            { href: "/services/site-visits", title: "Site visits", text: "See the property in person before you decide. Appointments arranged around availability.", Icon: CalendarIcon },
+          ].map(({ href, title, text, Icon }) => (
+            <Link key={href} href={href} className="surface-card surface-card-hover group p-5">
+              <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-cream-200 text-brand-700"><Icon className="h-5 w-5" /></span>
+              <h3 className="mt-4 font-serif text-xl font-semibold text-brand-900">{title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-ink-500">{text}</p>
+              <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-brand-700">Explore <ArrowRightIcon className="h-4 w-4 transition group-hover:translate-x-0.5" /></span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
       {/* Areas */}
       <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
         <div className="rounded-3xl border border-line bg-white p-6 sm:p-8">
