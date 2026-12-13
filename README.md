@@ -56,8 +56,10 @@ public/images/*.svg          original branded illustrations
 
 `netlify.toml` publishes `out/` with Node 22.
 
-- Git-connected deploy: push to `master` on the GitHub remote for this project.
-- Manual deploy: `npx netlify deploy --prod --dir out` after `npm run build` (link the `ra-realestate` site first).
+- Netlify project: **ra-realestate** (`f0ab5322-29fe-44a5-b97b-234877585658`)
+- Live URL: https://ra-realestate.netlify.app
+- Pushing to `master` on GitHub triggers a production build automatically (GitHub webhook → Netlify build hook), and Netlify builds the same commit from the repo.
+- Manual deploy: `npm run build`, then `npx netlify deploy --prod --dir out`.
 
 After deploy:
 
