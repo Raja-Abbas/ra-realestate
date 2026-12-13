@@ -133,10 +133,8 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en-PK" className={`${manrope.variable} ${fraunces.variable}`}>
-      <head>
-        <GoogleAnalytics />
-      </head>
       <body className="min-h-screen bg-cream-50">
+        <GoogleAnalytics />
         <GoogleTagManagerNoScript />
         <a
           href="#main"

@@ -1,3 +1,4 @@
+import Script from "next/script";
 import { SITE } from "@/lib/site";
 
 const GA_ID = SITE.gaMeasurementId;
@@ -5,22 +6,22 @@ const GA_ID = SITE.gaMeasurementId;
 /**
  * Google Analytics 4 (gtag.js).
  *
- * Renders nothing until a measurement ID is set in `src/lib/site.ts`.
- * These are plain script tags rendered in the root layout's <head>, so the
- * tags exist in the static HTML — the old-school placement that Google Search
- * Console's "Google Analytics" ownership check looks for.
+ * Renders nothing until `SITE.gaMeasurementId` in `src/lib/site.ts` is set.
+ * Loaded with next/script so the tags never clash with React hydration.
  */
 export default function GoogleAnalytics() {
   if (!/^G-[A-Z0-9]{4,}$/.test(GA_ID)) return null;
 
   return (
     <>
-      <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} />
-      <script
-        dangerouslySetInnerHTML={{
-          __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`,
-        }}
+      <Script
+        id="ga4-src"
+        src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
+        strategy="afterInteractive"
       />
+      <Script id="ga4-init" strategy="afterInteractive">
+        {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`}
+      </Script>
     </>
   );
 }
