@@ -1,29 +1,24 @@
+import Script from "next/script";
 import { SITE } from "@/lib/site";
 
 const GTM_ID = SITE.gtmContainerId;
 
 /**
- * Google Tag Manager.
- *
- * `GoogleTagManagerHead` goes inside the root layout's <head> and
- * `GoogleTagManagerBody` immediately after <body> opens. Both render nothing
- * until `SITE.gtmContainerId` in `src/lib/site.ts` is set. Plain script tags
- * are used so the container snippet exists in the static HTML, which is what
- * Search Console's "Google Tag Manager" ownership check looks for.
+ * Google Tag Manager, loaded with next/script so it does not disturb
+ * hydration. Renders nothing until `SITE.gtmContainerId` in
+ * `src/lib/site.ts` is set.
  */
-export function GoogleTagManagerHead() {
+export function GoogleTagManager() {
   if (!/^GTM-[A-Z0-9]{4,}$/.test(GTM_ID)) return null;
 
   return (
-    <script
-      dangerouslySetInnerHTML={{
-        __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});function load(){var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}if(d.readyState==='complete'){setTimeout(load,1500);}else{w.addEventListener('load',function(){setTimeout(load,1500);});}})(window,document,'script','dataLayer','${GTM_ID}');`,
-      }}
-    />
+    <Script id="gtm-init" strategy="afterInteractive">
+      {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`}
+    </Script>
   );
 }
 
-export function GoogleTagManagerBody() {
+export function GoogleTagManagerNoScript() {
   if (!/^GTM-[A-Z0-9]{4,}$/.test(GTM_ID)) return null;
 
   return (

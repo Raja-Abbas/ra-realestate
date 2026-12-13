@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MobileCta from "@/components/MobileCta";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
-import { GoogleTagManagerBody, GoogleTagManagerHead } from "@/components/GoogleTagManager";
+import { GoogleTagManager, GoogleTagManagerNoScript } from "@/components/GoogleTagManager";
 import JsonLd from "@/components/JsonLd";
 import { realEstateAgentSchema, websiteSchema } from "@/lib/schema";
 import { SITE } from "@/lib/site";
@@ -134,11 +134,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en-PK" className={`${manrope.variable} ${fraunces.variable}`}>
       <head>
-        <GoogleTagManagerHead />
         <GoogleAnalytics />
       </head>
       <body className="min-h-screen bg-cream-50">
-        <GoogleTagManagerBody />
+        <GoogleTagManagerNoScript />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-brand-800 focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-cream-50"
@@ -151,6 +150,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <div className="h-16 md:hidden" aria-hidden />
         <MobileCta />
         <JsonLd data={[realEstateAgentSchema(), websiteSchema()]} />
+        <GoogleTagManager />
       </body>
     </html>
   );
