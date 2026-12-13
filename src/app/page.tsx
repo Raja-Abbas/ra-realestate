@@ -4,7 +4,7 @@ import LeadForm from "@/components/LeadForm";
 import FaqAccordion from "@/components/FaqAccordion";
 import CtaBand from "@/components/CtaBand";
 import JsonLd from "@/components/JsonLd";
-import { faqSchema } from "@/lib/schema";
+import { faqSchema, webPageSchema } from "@/lib/schema";
 import { AREAS } from "@/lib/areas";
 import { GUIDES } from "@/lib/guides";
 import { HOME_FAQS } from "@/lib/faqs";
@@ -184,7 +184,17 @@ export default function HomePage() {
 
   return (
     <>
-      <JsonLd data={faqSchema(HOME_FAQS.slice(0, 8))} />
+      <JsonLd
+        data={[
+          webPageSchema({
+            name: "RA Estate Agent | Property in Abbottabad, Mansehra & Qalandarabad",
+            description:
+              "Buy or sell plots, houses, villas and commercial property in Abbottabad, Mansehra and Qalandarabad with local guidance, site visits and document support.",
+            path: "/",
+          }),
+          faqSchema(HOME_FAQS.slice(0, 8)),
+        ]}
+      />
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-cream-100">
@@ -318,6 +328,77 @@ export default function HomePage() {
               </Link>
             );
           })}
+        </div>
+      </section>
+
+      {/* Buyers / Sellers */}
+      <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
+        <div className="grid gap-4 lg:grid-cols-2">
+          <div className="surface-card p-6 sm:p-7">
+            <p className="eyebrow">For buyers</p>
+            <h2 className="mt-3 font-serif text-2xl font-semibold text-brand-900 sm:text-3xl">
+              Find the right property, not just any listing
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-ink-500">
+              Tell us the area, budget and property type. We shortlist realistic options, arrange site visits
+              and help you check the documents before you commit.
+            </p>
+            <ul className="mt-5 space-y-2.5 text-sm text-ink-700">
+              {[
+                "Residential & commercial plots in Abbottabad, Mansehra and Qalandarabad",
+                "Houses, villas and constructed buildings",
+                "Site visits by appointment, including for out-of-city buyers",
+                "Document checklist before token money or agreement",
+              ].map((item) => (
+                <li key={item} className="flex gap-2.5">
+                  <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link href="/buyer-requirements" className="inline-flex items-center gap-2 rounded-xl bg-brand-700 px-4 py-2.5 text-sm font-bold text-cream-50 transition hover:bg-brand-800">
+                Share buying requirement
+                <ArrowRightIcon className="h-4 w-4" />
+              </Link>
+              <Link href="/services/buy-property" className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-4 py-2.5 text-sm font-bold text-brand-800 transition hover:border-brand-300">
+                How buying works
+              </Link>
+            </div>
+          </div>
+
+          <div className="surface-card p-6 sm:p-7">
+            <p className="eyebrow">For sellers</p>
+            <h2 className="mt-3 font-serif text-2xl font-semibold text-brand-900 sm:text-3xl">
+              Sell with clear pricing and serious enquiries
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-ink-500">
+              Share your property details and expected price. We give honest market feedback, screen buyers
+              and coordinate viewings so you deal with serious people.
+            </p>
+            <ul className="mt-5 space-y-2.5 text-sm text-ink-700">
+              {[
+                "Sell plots, houses, villas, shops or commercial buildings",
+                "Practical asking-price guidance based on local market",
+                "Buyer screening before viewings",
+                "Support for owners living in another city or abroad",
+              ].map((item) => (
+                <li key={item} className="flex gap-2.5">
+                  <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link href="/list-your-property" className="inline-flex items-center gap-2 rounded-xl bg-brand-700 px-4 py-2.5 text-sm font-bold text-cream-50 transition hover:bg-brand-800">
+                List your property
+                <ArrowRightIcon className="h-4 w-4" />
+              </Link>
+              <Link href="/services/sell-property" className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-4 py-2.5 text-sm font-bold text-brand-800 transition hover:border-brand-300">
+                How selling works
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -490,6 +571,60 @@ export default function HomePage() {
             </Link>
           </div>
           <FaqAccordion faqs={HOME_FAQS.slice(0, 8)} />
+        </div>
+      </section>
+
+      {/* Local SEO / intent */}
+      <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
+        <div className="rounded-3xl border border-line bg-white p-6 sm:p-8">
+          <p className="eyebrow">Property searches we help with</p>
+          <h2 className="mt-3 font-serif text-3xl font-semibold text-brand-900 sm:text-4xl">
+            Buyers and sellers across the Abbottabad region
+          </h2>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-500">
+            People contact RA Estate Agent for plots, houses, commercial property, site visits and document
+            guidance. If your requirement is in or near our service areas, send it on WhatsApp and we’ll tell
+            you the practical next step.
+          </p>
+          <div className="mt-6 grid gap-6 lg:grid-cols-2">
+            <div>
+              <h3 className="text-sm font-bold text-brand-900">Popular areas</h3>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {AREAS.map((area) => (
+                  <Link key={area.slug} href={`/areas/${area.slug}`} className="rounded-full border border-line bg-cream-50 px-3.5 py-2 text-xs font-bold text-brand-800 transition hover:border-gold-400/60 hover:bg-white">
+                    {area.name}
+                  </Link>
+                ))}
+              </div>
+            </div>
+            <div>
+              <h3 className="text-sm font-bold text-brand-900">Popular services</h3>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {SERVICES.map((service) => (
+                  <Link key={service.slug} href={`/services/${service.slug}`} className="rounded-full border border-line bg-cream-50 px-3.5 py-2 text-xs font-bold text-brand-800 transition hover:border-gold-400/60 hover:bg-white">
+                    {service.name}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
+          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4 text-sm text-ink-700">
+            {[
+              "Plots for sale in Abbottabad",
+              "Houses for sale in Mansehra",
+              "Property in Qalandarabad",
+              "Commercial property in Abbottabad",
+              "Buy property in Abbottabad",
+              "Sell property in Mansehra",
+              "Site visit and document support",
+              "Overseas buyer coordination",
+            ].map((item) => (
+              <div key={item} className="flex gap-2.5 rounded-xl border border-line bg-cream-50 px-3 py-3">
+                <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" />
+                <span>{item}</span>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

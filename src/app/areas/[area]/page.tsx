@@ -8,7 +8,7 @@ import JsonLd from "@/components/JsonLd";
 import KeywordChips from "@/components/KeywordChips";
 import LeadForm from "@/components/LeadForm";
 import PageHero from "@/components/PageHero";
-import { areaSchema, breadcrumbSchema, faqSchema, placeSchema } from "@/lib/schema";
+import { areaSchema, breadcrumbSchema, faqSchema, placeSchema, webPageSchema } from "@/lib/schema";
 import { AREAS, getArea } from "@/lib/areas";
 import { SERVICES } from "@/lib/services";
 import { ArrowRightIcon, CheckIcon, HomeIcon, MapPinIcon } from "@/components/icons";
@@ -62,6 +62,11 @@ export default async function AreaPage({ params }: { params: Promise<Params> }) 
     <>
       <JsonLd
         data={[
+          webPageSchema({
+            name: area.title,
+            description: area.description,
+            path: `/areas/${area.slug}`,
+          }),
           areaSchema(area),
           placeSchema(area),
           breadcrumbSchema([
@@ -170,6 +175,25 @@ export default async function AreaPage({ params }: { params: Promise<Params> }) 
                 className="rounded-full bg-brand-800 px-3.5 py-2 text-xs font-bold text-cream-50 transition hover:bg-brand-900"
               >
                 All areas
+              </Link>
+            </div>
+          </section>
+
+          <section className="mt-10 grid gap-4 sm:grid-cols-2">
+            <div className="surface-card p-5">
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-gold-600">Buyers</p>
+              <h2 className="mt-2 font-serif text-xl font-semibold text-brand-900">Buying property in {area.shortName}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-ink-500">Looking for a plot, house, villa or commercial property in {area.name}? Share your budget and requirement and we’ll arrange a site visit.</p>
+              <Link href="/buyer-requirements" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-brand-700 underline decoration-gold-400 decoration-2 underline-offset-4">
+                Send buying requirement <ArrowRightIcon className="h-4 w-4" />
+              </Link>
+            </div>
+            <div className="surface-card p-5">
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-gold-600">Sellers</p>
+              <h2 className="mt-2 font-serif text-xl font-semibold text-brand-900">Selling property in {area.shortName}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-ink-500">Want to sell a plot, house or commercial property in {area.name}? We’ll give honest market feedback and connect you with serious buyers.</p>
+              <Link href="/list-your-property" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-brand-700 underline decoration-gold-400 decoration-2 underline-offset-4">
+                List your property <ArrowRightIcon className="h-4 w-4" />
               </Link>
             </div>
           </section>

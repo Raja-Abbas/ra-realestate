@@ -22,9 +22,10 @@ export function realEstateAgentSchema() {
     "@type": "RealEstateAgent",
     "@id": `${SITE.url}/#organization`,
     name: SITE.name,
-    alternateName: "RA Estate Agent Abbottabad",
+    alternateName: ["RA Estate Agent Abbottabad", "RA Estate Agent Mansehra", "RA Estate Agent Qalandarabad"],
     url: SITE.url,
     description: SITE.description,
+    slogan: SITE.tagline,
     telephone: SITE.phoneE164,
     image: abs("/images/hero-property.svg"),
     logo: abs("/logo.svg"),
@@ -50,9 +51,12 @@ export function realEstateAgentSchema() {
       "Commercial plots",
       "Houses and villas",
       "Commercial property",
+      "Agricultural land",
       "Property documentation",
       "Property valuation guidance",
       "Property site visits",
+      "Property buying in Abbottabad",
+      "Property selling in Mansehra",
     ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
@@ -68,13 +72,14 @@ export function realEstateAgentSchema() {
         "Property site visits",
       ].map((name) => ({
         "@type": "Offer",
-        itemOffered: { "@type": "Service", name },
+        itemOffered: { "@type": "Service", name, areaServed: AREA_SERVED },
       })),
     },
     contactPoint: {
       "@type": "ContactPoint",
       telephone: SITE.phoneE164,
       contactType: "sales",
+      contactOption: "TollFree",
       areaServed: "PK",
       availableLanguage: ["English", "Urdu"],
     },
@@ -90,6 +95,30 @@ export function websiteSchema() {
     url: SITE.url,
     description: SITE.description,
     publisher: { "@id": `${SITE.url}/#organization` },
+    inLanguage: "en-PK",
+  };
+}
+
+export function webPageSchema({
+  name,
+  description,
+  path,
+  type = "WebPage",
+}: {
+  name: string;
+  description: string;
+  path: string;
+  type?: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": type,
+    "@id": abs(`${path}#webpage`),
+    name,
+    description,
+    url: abs(path),
+    isPartOf: { "@id": `${SITE.url}/#website` },
+    about: { "@id": `${SITE.url}/#organization` },
     inLanguage: "en-PK",
   };
 }

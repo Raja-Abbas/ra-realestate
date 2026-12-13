@@ -8,7 +8,7 @@ import JsonLd from "@/components/JsonLd";
 import KeywordChips from "@/components/KeywordChips";
 import LeadForm from "@/components/LeadForm";
 import PageHero from "@/components/PageHero";
-import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqSchema, serviceSchema, webPageSchema } from "@/lib/schema";
 import { SERVICES, getService } from "@/lib/services";
 import { AREAS } from "@/lib/areas";
 import { ArrowRightIcon, CheckIcon, MapPinIcon } from "@/components/icons";
@@ -57,6 +57,11 @@ export default async function ServicePage({ params }: { params: Promise<Params> 
     <>
       <JsonLd
         data={[
+          webPageSchema({
+            name: service.title,
+            description: service.description,
+            path: `/services/${service.slug}`,
+          }),
           serviceSchema(service),
           breadcrumbSchema([
             { name: "Home", href: "/" },
@@ -130,6 +135,21 @@ export default async function ServicePage({ params }: { params: Promise<Params> 
                 </li>
               ))}
             </ol>
+          </section>
+
+          <section className="mt-10 grid gap-4 sm:grid-cols-2">
+            <div className="surface-card p-5">
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-gold-600">For buyers</p>
+              <h3 className="mt-2 text-base font-bold text-brand-900">Need help buying in this category?</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-ink-500">Share your area, budget and timeline. We’ll reply with realistic options and the next step.</p>
+              <Link href="/buyer-requirements" className="mt-3 inline-flex items-center gap-2 text-sm font-bold text-brand-700 underline decoration-gold-400 decoration-2 underline-offset-4">Buyer requirements <ArrowRightIcon className="h-4 w-4" /></Link>
+            </div>
+            <div className="surface-card p-5">
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-gold-600">For sellers</p>
+              <h3 className="mt-2 text-base font-bold text-brand-900">Want to sell a property like this?</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-ink-500">Send the location, size and expected price. We’ll give honest feedback and connect with serious buyers.</p>
+              <Link href="/list-your-property" className="mt-3 inline-flex items-center gap-2 text-sm font-bold text-brand-700 underline decoration-gold-400 decoration-2 underline-offset-4">List your property <ArrowRightIcon className="h-4 w-4" /></Link>
+            </div>
           </section>
 
           <section className="mt-10 rounded-2xl border border-line bg-cream-100 p-5 sm:p-6">

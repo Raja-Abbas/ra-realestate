@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
 import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
-import { breadcrumbSchema, faqSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 import { AREAS } from "@/lib/areas";
 import { ArrowRightIcon, ClockIcon, MapPinIcon, ShieldIcon } from "@/components/icons";
 
@@ -62,6 +62,12 @@ export default function AreasPage() {
     <>
       <JsonLd
         data={[
+          webPageSchema({
+            name: "Property Areas We Cover in Abbottabad & Mansehra | RA Estate Agent",
+            description:
+              "Local property guides for Abbottabad, Mansehra, Qalandarabad, Abbottabad Tehsil, Mirpur, Jhangi Syedan and Kaghan Colony.",
+            path: "/areas",
+          }),
           breadcrumbSchema([
             { name: "Home", href: "/" },
             { name: "Areas", href: "/areas" },
