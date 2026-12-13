@@ -23,8 +23,8 @@ This is a truthful lead-generation site, not a listings portal.
 - Fonts via `next/font` (Manrope + Fraunces)
 - JSON-LD schema: `RealEstateAgent`, `WebSite`, `BreadcrumbList`, `FAQPage`, `Service`, `Place`, `Article`
 - Sitemap and robots are generated at build time (`src/app/sitemap.ts`, `src/app/robots.ts`)
-- Google Tag Manager container **GTM-PLQ8J6PC** is loaded from `<head>` (plus the `noscript` fallback) via `src/components/GoogleTagManager.tsx`; GA4 can be configured inside GTM.
-- Google Analytics 4 is also wired in `src/components/GoogleAnalytics.tsx` and stays off unless `SITE.gaMeasurementId` in `src/lib/site.ts` is set to a `G-XXXXXXXXXX` value
+- Google Tag Manager container **GTM-PLQ8J6PC** loads on browser idle via `src/components/GoogleTagManager.tsx` (plus the `noscript` fallback); GA4 and other tags can be configured inside GTM.
+- A direct GA4 hook exists in `src/components/GoogleAnalytics.tsx` and stays off unless `SITE.gaMeasurementId` in `src/lib/site.ts` is set to a `G-XXXXXXXXXX` value
 
 ## Commands
 
