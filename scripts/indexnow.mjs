@@ -10,7 +10,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const HOST = "ra-realestate.netlify.app";
-const KEY = "5d5f42f378451a26f662a05270e5d21f";
+const KEY = "f2425795a2681cb42e0e6e4e5a3cbc98";
 
 let urls = [];
 try {
