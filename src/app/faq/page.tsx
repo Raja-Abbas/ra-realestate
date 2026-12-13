@@ -5,7 +5,7 @@ import CtaBand from "@/components/CtaBand";
 import FaqAccordion from "@/components/FaqAccordion";
 import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
-import { breadcrumbSchema, faqSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 import { CONTACT_FAQS, HOME_FAQS } from "@/lib/faqs";
 import { ArrowRightIcon } from "@/components/icons";
 
@@ -99,6 +99,7 @@ export default function FaqPage() {
     <>
       <JsonLd
         data={[
+          webPageSchema({ name: "Property FAQs | RA Estate Agent Abbottabad & Mansehra", description: "Common questions about buying, selling, plots, houses, site visits, documents and overseas property enquiries in Abbottabad, Mansehra and Qalandarabad.", path: "/faq" }),
           faqSchema(allFaqs),
           breadcrumbSchema([
             { name: "Home", href: "/" },

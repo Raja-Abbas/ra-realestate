@@ -5,7 +5,7 @@ import CtaBand from "@/components/CtaBand";
 import FaqAccordion from "@/components/FaqAccordion";
 import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
-import { breadcrumbSchema, faqSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 import { AREAS } from "@/lib/areas";
 import { SITE, telLink, waLink } from "@/lib/site";
 import {
@@ -117,6 +117,7 @@ export default function AboutPage() {
     <>
       <JsonLd
         data={[
+          webPageSchema({ name: "About RA Estate Agent | Property Consultancy in Abbottabad", description: "RA Estate Agent helps buyers and sellers in Abbottabad, Mansehra and Qalandarabad with plots, houses, commercial property, site visits and document guidance.", path: "/about", type: "AboutPage" }),
           breadcrumbSchema([
             { name: "Home", href: "/" },
             { name: "About", href: "/about" },

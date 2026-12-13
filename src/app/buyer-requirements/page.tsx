@@ -5,7 +5,7 @@ import CtaBand from "@/components/CtaBand";
 import FaqAccordion from "@/components/FaqAccordion";
 import JsonLd from "@/components/JsonLd";
 import LeadForm from "@/components/LeadForm";
-import { breadcrumbSchema, faqSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 import { AREAS } from "@/lib/areas";
 import { ArrowRightIcon, CheckIcon, CompassIcon, ShieldIcon, WhatsAppIcon } from "@/components/icons";
 import { waLink } from "@/lib/site";
@@ -88,6 +88,7 @@ export default function BuyerRequirementsPage() {
     <>
       <JsonLd
         data={[
+          webPageSchema({ name: "Buyer Requirements | Find Property in Abbottabad, Mansehra & Qalandarabad", description: "Share your property requirement with RA Estate Agent. We help buyers find plots, houses, villas and commercial property with site visits and document guidance.", path: "/buyer-requirements" }),
           faqSchema(buyerFaqs),
           breadcrumbSchema([
             { name: "Home", href: "/" },

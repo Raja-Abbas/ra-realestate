@@ -5,7 +5,7 @@ import CtaBand from "@/components/CtaBand";
 import FaqAccordion from "@/components/FaqAccordion";
 import JsonLd from "@/components/JsonLd";
 import LeadForm from "@/components/LeadForm";
-import { breadcrumbSchema, faqSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/schema";
 import { AREAS } from "@/lib/areas";
 import { ArrowRightIcon, CheckIcon, DocumentIcon, ShieldIcon } from "@/components/icons";
 
@@ -92,6 +92,7 @@ export default function ListYourPropertyPage() {
     <>
       <JsonLd
         data={[
+          webPageSchema({ name: "List Your Property | Sell in Abbottabad, Mansehra & Qalandarabad", description: "List your plot, house, villa or commercial property with RA Estate Agent for honest pricing feedback, buyer matching and organised viewings.", path: "/list-your-property" }),
           faqSchema(sellerFaqs),
           breadcrumbSchema([
             { name: "Home", href: "/" },

@@ -216,6 +216,21 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      <section className="mx-auto mt-14 w-full max-w-6xl px-4 sm:px-6">
+        <div className="surface-card p-6 sm:p-8">
+          <p className="eyebrow">Popular property needs</p>
+          <h2 className="mt-3 font-serif text-2xl font-semibold text-brand-900 sm:text-3xl">Buyers and sellers usually start here</h2>
+          <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4 text-sm text-ink-700">
+            {["Buy a plot in Abbottabad","Sell a house in Mansehra","Commercial property in Abbottabad","Property in Qalandarabad","House or villa in Abbottabad","Agricultural land in Mansehra","Document and registry guidance","Site visit before you decide"].map((item) => (
+              <div key={item} className="flex gap-2.5 rounded-xl border border-line bg-cream-50 px-3 py-3">
+                <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" />
+                <span>{item}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <CtaBand title="Not sure which service fits?" text="Tell us the property and your situation in a short WhatsApp message. We will point you to the right next step — even if that means telling you to wait." />
     </>
   );

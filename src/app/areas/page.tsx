@@ -174,6 +174,22 @@ export default function AreasPage() {
         </div>
       </section>
 
+      <section className="mx-auto mt-14 w-full max-w-6xl px-4 sm:px-6">
+        <div className="surface-card p-6 sm:p-8">
+          <p className="eyebrow">Buy or sell by area</p>
+          <h2 className="mt-3 font-serif text-2xl font-semibold text-brand-900 sm:text-3xl">Looking for property in a specific area?</h2>
+          <p className="mt-2 text-sm leading-relaxed text-ink-500">Choose your area to see local guidance for plots, houses, commercial property, site visits and document checks.</p>
+          <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {AREAS.map((area) => (
+              <Link key={area.slug} href={'/areas/' + area.slug} className="rounded-2xl border border-line bg-cream-50 p-4 transition hover:border-gold-400/60 hover:bg-white">
+                <p className="text-sm font-bold text-brand-900">{area.name}</p>
+                <p className="mt-1 text-xs text-ink-500">Buy or sell property in {area.shortName}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <CtaBand
         title="Tell us where you want to buy or sell"
         text="Share the area, property type and budget or expected price. We will reply with what is realistic and the next step."
