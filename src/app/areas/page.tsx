@@ -179,7 +179,7 @@ export default function AreasPage() {
         <div className="surface-card p-6 sm:p-8">
           <p className="eyebrow">Buy or sell by area</p>
           <h2 className="mt-3 font-serif text-2xl font-semibold text-brand-900 sm:text-3xl">Looking for property in a specific area?</h2>
-          <p className="mt-2 text-sm leading-relaxed text-ink-500">Choose your area to see local guidance for plots, houses, commercial property, site visits and document checks.</p>
+          <p className="mt-2 text-sm leading-relaxed text-ink-500">Choose your area to see local guidance for plots, houses, commercial property, site visits and document checks. We also handle enquiries for Jinnahabad, Jadoon Colony, Havelian, Nathia Gali, Murree, Naran, Kaghan and nearby areas of Khyber Pakhtunkhwa where we can assist.</p>
           <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {AREAS.map((area) => (
               <Link key={area.slug} href={'/areas/' + area.slug} className="rounded-2xl border border-line bg-cream-50 p-4 transition hover:border-gold-400/60 hover:bg-white">

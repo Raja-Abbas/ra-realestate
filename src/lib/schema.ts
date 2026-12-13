@@ -14,6 +14,15 @@ const AREA_SERVED = [
   { "@type": "Place", name: "Mirpur, Abbottabad" },
   { "@type": "Place", name: "Jhangi Syedan, Abbottabad" },
   { "@type": "Place", name: "Kaghan Colony, Abbottabad" },
+  { "@type": "Place", name: "Jinnahabad, Abbottabad" },
+  { "@type": "Place", name: "Jadoon Colony, Abbottabad" },
+  { "@type": "City", name: "Havelian" },
+  { "@type": "City", name: "Nathia Gali" },
+  { "@type": "City", name: "Murree" },
+  { "@type": "Place", name: "Naran" },
+  { "@type": "Place", name: "Kaghan" },
+  { "@type": "AdministrativeArea", name: "Khyber Pakhtunkhwa" },
+  { "@type": "Country", name: "Pakistan" },
 ];
 
 export function realEstateAgentSchema() {

@@ -4,7 +4,7 @@ export const SITE = {
   url: "https://ra-realestate.netlify.app",
   tagline: "Property guidance you can trust",
   description:
-    "RA Estate Agent is a real estate consultancy serving Abbottabad, Mansehra and Qalandarabad. We help buyers and sellers with residential and commercial plots, houses, villas, property viewing, market guidance and documentation support.",
+    "RA Estate Agent is a real estate consultancy serving Abbottabad, Mansehra, Qalandarabad and nearby areas of Khyber Pakhtunkhwa. We help buyers and sellers with residential and commercial plots, houses, villas, property viewing, market guidance and documentation support.",
   phoneDisplay: "0316 0539959",
   phoneE164: "+923160539959",
   whatsappNumber: "923160539959",
@@ -13,7 +13,7 @@ export const SITE = {
   addressNote:
     "We work by appointment and site visits. There is no walk-in office.",
   serviceAreaLine: "Abbottabad · Mansehra · Qalandarabad",
-  foundedNote: "Serving buyers and sellers across the Abbottabad region.",
+  foundedNote: "Serving buyers and sellers across Abbottabad, Mansehra, Qalandarabad and nearby areas of Khyber Pakhtunkhwa.",
   disclaimer:
     "RA Estate Agent provides property facilitation and general guidance. We are not a law firm or a government registration office. Buyers and sellers should independently verify title documents and obtain legal advice before making a transaction.",
   // GA4 measurement ID, e.g. "G-XXXXXXXXXX". Leave empty to disable analytics.
@@ -55,6 +55,12 @@ export const AREA_OPTIONS = [
   "Mirpur, Abbottabad",
   "Jhangi Syedan",
   "Kaghan Colony",
+  "Jinnahabad, Abbottabad",
+  "Jadoon Colony, Abbottabad",
+  "Havelian",
+  "Nathia Gali",
+  "Murree",
+  "Naran / Kaghan",
   "Other area nearby",
 ] as const;
 
