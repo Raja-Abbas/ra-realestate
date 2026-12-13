@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MobileCta from "@/components/MobileCta";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import JsonLd from "@/components/JsonLd";
 import { realEstateAgentSchema, websiteSchema } from "@/lib/schema";
 import { SITE } from "@/lib/site";
@@ -131,6 +132,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en-PK" className={`${manrope.variable} ${fraunces.variable}`}>
+      <head>
+        <GoogleAnalytics />
+      </head>
       <body className="min-h-screen bg-cream-50">
         <a
           href="#main"

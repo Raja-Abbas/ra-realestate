@@ -23,6 +23,7 @@ This is a truthful lead-generation site, not a listings portal.
 - Fonts via `next/font` (Manrope + Fraunces)
 - JSON-LD schema: `RealEstateAgent`, `WebSite`, `BreadcrumbList`, `FAQPage`, `Service`, `Place`, `Article`
 - Sitemap and robots are generated at build time (`src/app/sitemap.ts`, `src/app/robots.ts`)
+- Google Analytics 4 is wired in `src/components/GoogleAnalytics.tsx` and stays off until `SITE.gaMeasurementId` in `src/lib/site.ts` is set to a `G-XXXXXXXXXX` value
 
 ## Commands
 

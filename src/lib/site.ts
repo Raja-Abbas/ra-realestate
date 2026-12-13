@@ -16,6 +16,8 @@ export const SITE = {
   foundedNote: "Serving buyers and sellers across the Abbottabad region.",
   disclaimer:
     "RA Estate Agent provides property facilitation and general guidance. We are not a law firm or a government registration office. Buyers and sellers should independently verify title documents and obtain legal advice before making a transaction.",
+  // GA4 measurement ID, e.g. "G-XXXXXXXXXX". Leave empty to disable analytics.
+  gaMeasurementId: "",
 } as const;
 
 export const whatsappDefaultMessage =
