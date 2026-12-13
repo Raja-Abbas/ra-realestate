@@ -4,7 +4,6 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MobileCta from "@/components/MobileCta";
-import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { GoogleTagManager, GoogleTagManagerNoScript } from "@/components/GoogleTagManager";
 import JsonLd from "@/components/JsonLd";
 import { realEstateAgentSchema, websiteSchema } from "@/lib/schema";
@@ -134,7 +133,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en-PK" className={`${manrope.variable} ${fraunces.variable}`}>
       <body className="min-h-screen bg-cream-50">
-        <GoogleAnalytics />
         <GoogleTagManagerNoScript />
         <a
           href="#main"

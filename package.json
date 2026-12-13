@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "npm run check:encoding && next build && npm run check:encoding:built",
-    "postbuild": "node scripts/indexnow.mjs",
+    "postbuild": "node scripts/inject-ga.mjs && node scripts/indexnow.mjs",
     "check:encoding": "node scripts/check-encoding.mjs",
     "check:encoding:built": "node scripts/check-encoding.mjs --built",
     "start": "next start"

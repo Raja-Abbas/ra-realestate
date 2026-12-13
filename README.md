@@ -23,8 +23,8 @@ This is a truthful lead-generation site, not a listings portal.
 - Fonts via `next/font` (Manrope + Fraunces)
 - JSON-LD schema: `RealEstateAgent`, `WebSite`, `BreadcrumbList`, `FAQPage`, `Service`, `Place`, `Article`
 - Sitemap and robots are generated at build time (`src/app/sitemap.ts`, `src/app/robots.ts`)
-- Google Analytics 4 is live via `src/components/GoogleAnalytics.tsx` using measurement ID `G-M39EH7WX8K` (`SITE.gaMeasurementId` in `src/lib/site.ts`)
-- Google Tag Manager is available in `src/components/GoogleTagManager.tsx` but disabled (`SITE.gtmContainerId` is empty). Do not run a GA4 tag inside GTM for the same stream as the direct tag, or page views will be counted twice.
+- Google Analytics 4 (`G-M39EH7WX8K`, set in `src/lib/site.ts`) is injected into the static `<head>` of every exported page by `scripts/inject-ga.mjs` during postbuild, so the gtag snippet is present in the served HTML (required for Search Console's GA ownership check). No React component loads it at runtime.
+- Google Tag Manager is available in `src/components/GoogleTagManager.tsx` but disabled (`SITE.gtmContainerId` is empty). Do not run a GA4 tag inside GTM for the same stream, or page views will be counted twice.
 
 ## Commands
 
@@ -51,6 +51,7 @@ src/lib/guides.ts            6 long-form property guides
 src/lib/faqs.ts              shared FAQ sets
 src/lib/schema.ts            JSON-LD builders
 scripts/check-encoding.mjs   mojibake guard for source and built HTML
+scripts/inject-ga.mjs        injects GA4 gtag snippet into out/*.html (for Search Console verification)
 scripts/indexnow.mjs         submits built sitemap URLs to IndexNow (Bing/Yandex)
 public/images/*.svg          original branded illustrations
 ```
