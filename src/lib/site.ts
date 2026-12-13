@@ -17,9 +17,12 @@ export const SITE = {
   disclaimer:
     "RA Estate Agent provides property facilitation and general guidance. We are not a law firm or a government registration office. Buyers and sellers should independently verify title documents and obtain legal advice before making a transaction.",
   // GA4 measurement ID, e.g. "G-XXXXXXXXXX". Leave empty to disable analytics.
-  gaMeasurementId: "",
+  gaMeasurementId: "G-M39EH7WX8K",
   // Google Tag Manager container, e.g. "GTM-XXXXXXX". Leave empty to disable.
-  gtmContainerId: "GTM-PLQ8J6PC",
+  // Kept empty: GA4 is loaded directly. Fill this in only if the container
+  // contains tags you need, and never put a GA4 tag for the same stream inside
+  // it too, or page views will be counted twice.
+  gtmContainerId: "",
 } as const;
 
 export const whatsappDefaultMessage =
