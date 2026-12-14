@@ -662,6 +662,53 @@ export default function HomePage() {
         </div>
       </section>
 
+
+      {/* Search phrases */}
+      <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
+        <div className="rounded-3xl border border-line bg-white p-6 sm:p-8">
+          <p className="eyebrow">People search for</p>
+          <h2 className="mt-3 font-serif text-3xl font-semibold text-brand-900 sm:text-4xl">Property searches we can help with</h2>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-500">Common searches from buyers and sellers across Abbottabad, Mansehra, Qalandarabad and nearby areas. Tap a service or area page to get started.</p>
+          <div className="mt-8 grid gap-6 lg:grid-cols-2">
+            <div>
+              <h3 className="text-sm font-bold text-brand-900">High-demand property searches</h3>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {["property for sale in Abbottabad","plots for sale in Abbottabad","house for sale in Abbottabad","property dealer in Abbottabad","real estate agent Abbottabad","property for sale in Mansehra","plots for sale in Mansehra","house for sale in Mansehra","commercial property in Abbottabad","buy property in Abbottabad","sell property in Abbottabad","property in Qalandarabad","plots in Qalandarabad","property consultant Abbottabad","land for sale in Abbottabad","houses for sale in Abbottabad","property dealer Mansehra","real estate Abbottabad","property for sale KPK","property agent Abbottabad"].map((t)=>(
+                  <span key={t} className="rounded-full border border-line bg-cream-50 px-3 py-1.5 text-xs font-semibold text-ink-700">{t}</span>
+                ))}
+              </div>
+            </div>
+            <div>
+              <h3 className="text-sm font-bold text-brand-900">Buy / sell intent searches</h3>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {["buy plot in Abbottabad","sell plot in Abbottabad","buy house in Mansehra","sell house in Mansehra","5 marla plot for sale Abbottabad","10 marla plot for sale Abbottabad","1 kanal plot for sale Abbottabad","commercial plot for sale Abbottabad","shop for sale in Abbottabad","house for rent or sale Abbottabad","buy villa in Abbottabad","sell commercial property Abbottabad","agricultural land Mansehra","plot for sale near Mandian Abbottabad","house for sale in Qalandarabad","buy residential plot Mansehra","sell inherited property Abbottabad","property investment Abbottabad","office or shop for sale Abbottabad","buy land in Abbottabad Tehsil"].map((t)=>(
+                  <span key={t} className="rounded-full border border-line bg-cream-50 px-3 py-1.5 text-xs font-semibold text-ink-700">{t}</span>
+                ))}
+              </div>
+            </div>
+            <div>
+              <h3 className="text-sm font-bold text-brand-900">Specific buyer & seller needs</h3>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {["sell my house in Abbottabad","buy 5 marla house Abbottabad","sell plot in Qalandarabad","buy commercial building Mansehra","plot for sale near Ayub Medical College","house for sale in Jhangi Syedan","plot for sale in Kaghan Colony","buy home in Abbottabad Tehsil","sell shop in Abbottabad","property valuation in Abbottabad","property documents check Abbottabad","site visit for property Abbottabad","overseas Pakistani buy property Abbottabad","buy plot on installments Abbottabad area","sell land near Havelian","family house for sale Mansehra","new house for sale Abbottabad","plot dealer near Mirpur Abbottabad","commercial plaza investment Abbottabad","list my property in Mansehra"].map((t)=>(
+                  <span key={t} className="rounded-full border border-line bg-cream-50 px-3 py-1.5 text-xs font-semibold text-ink-700">{t}</span>
+                ))}
+              </div>
+            </div>
+            <div>
+              <h3 className="text-sm font-bold text-brand-900">Local area searches</h3>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {["property in Mirpur Abbottabad","property in Jinnahabad Abbottabad","property in Jadoon Colony Abbottabad","property in Havelian","property in Nathia Gali","property in Murree","property in Naran Kaghan","plot in Jhangi Syedan Abbottabad","house in Kaghan Colony Abbottabad","property near Abbottabad Tehsil"].map((t)=>(
+                  <span key={t} className="rounded-full border border-line bg-cream-50 px-3 py-1.5 text-xs font-semibold text-ink-700">{t}</span>
+                ))}
+              </div>
+              <div className="mt-5 rounded-2xl border border-gold-400/40 bg-gold-300/10 p-4 text-sm text-ink-700">
+                <p className="font-bold text-brand-900">???? ??? ???? ????</p>
+                <p className="mt-1">???? ????? ???????? ????????? ??? ????? ???? ???? ?? ????? ??????? ?????? ?? ????? ?? ??? ???? ??? ????: <span className="font-semibold">0316 0539959</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
       <CtaBand />
     </>
   );
