@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE.url}/about`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE.url}/contact`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE.url}/faq`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${SITE.url}/property-searches`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE.url}/privacy`, changeFrequency: "yearly", priority: 0.3 },
   ];
 

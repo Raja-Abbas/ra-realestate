@@ -72,6 +72,7 @@ export const NAV_ITEMS: NavItem[] = [
   { href: "/areas", label: "Areas" },
   { href: "/services", label: "Services" },
   { href: "/guides", label: "Guides" },
+  { href: "/property-searches", label: "Searches" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
