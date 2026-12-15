@@ -47,6 +47,7 @@ export function realEstateAgentSchema() {
       postalCode: "22040",
       addressCountry: "PK",
     },
+    priceRange: "Negotiable",
     areaServed: AREA_SERVED,
     serviceArea: AREA_SERVED,
     openingHoursSpecification: {
