@@ -41,6 +41,7 @@ export function realEstateAgentSchema() {
     sameAs: [SITE.googleBusinessProfile],
     address: {
       "@type": "PostalAddress",
+      streetAddress: "Abbottabad",
       addressLocality: "Abbottabad",
       addressRegion: "Khyber Pakhtunkhwa",
       postalCode: "22040",
