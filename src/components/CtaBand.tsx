@@ -4,7 +4,7 @@ import { ArrowRightIcon, PhoneIcon, WhatsAppIcon } from "@/components/icons";
 
 export default function CtaBand({
   title = "Ready to talk about your property?",
-  text = "Send your requirement on WhatsApp and we will help you with the next step, whether you are buying, selling or just comparing options.",
+  text = "Send your requirement on WhatsApp for clear communication, market-based guidance, and negotiable property options ? whether you are buying, selling, or comparing plots, houses, villas, or buildings.",
 }: {
   title?: string;
   text?: string;

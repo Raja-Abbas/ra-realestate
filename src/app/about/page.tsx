@@ -23,7 +23,7 @@ import {
 export const metadata: Metadata = {
   title: "About RA Estate Agent Abbottabad",
   description:
-    "RA Estate Agent is a property consultancy serving Abbottabad, Mansehra and Qalandarabad. Learn how we work with buyers and sellers, what we check, and what we do not promise.",
+    "RA Estate Agent is a property consultancy serving Abbottabad, Mansehra and Qalandarabad. Clear communication, market-based guidance, negotiable options, and honest support for buying and selling plots, houses, villas, and buildings.",
   keywords: [
     "about RA Estate Agent",
     "RA Estate Agent Abbottabad",

@@ -2,9 +2,9 @@ export const SITE = {
   name: "RA Estate Agent",
   shortName: "RA Estate",
   url: "https://ra-realestate.netlify.app",
-  tagline: "Property guidance you can trust",
+  tagline: "Clear communication. Practical property guidance.",
   description:
-    "RA Estate Agent is a real estate consultancy serving Abbottabad, Mansehra, Qalandarabad and nearby areas of Khyber Pakhtunkhwa. We help buyers and sellers with residential and commercial plots, houses, villas, property viewing, market guidance and documentation support.",
+    "RA Estate Agent is a real estate consultancy serving Abbottabad, Mansehra, Qalandarabad and nearby areas of Khyber Pakhtunkhwa. We help buyers and sellers with residential and commercial plots, houses, villas and buildings through clear communication, market-based guidance, site visits and documentation support.",
   phoneDisplay: "0316 0539959",
   phoneE164: "+923160539959",
   whatsappNumber: "923160539959",

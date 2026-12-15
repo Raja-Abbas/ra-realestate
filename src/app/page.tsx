@@ -168,6 +168,11 @@ const whyUs = [
     title: "No invented listings",
     text: "We do not publish fake properties, made-up prices or guaranteed returns. Current opportunities are shared on request.",
   },
+  {
+    Icon: CheckIcon,
+    title: "Clear communication & negotiable options",
+    text: "We explain options clearly, share market-based guidance, and help buyers and sellers discuss negotiable prices based on the property and seller.",
+  },
 ];
 
 const steps = [
