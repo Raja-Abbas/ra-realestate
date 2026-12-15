@@ -38,6 +38,12 @@ export function realEstateAgentSchema() {
     telephone: SITE.phoneE164,
     image: abs("/images/hero-property.svg"),
     logo: abs("/logo.svg"),
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Abbottabad",
+      addressRegion: "Khyber Pakhtunkhwa",
+      addressCountry: "PK",
+    },
     areaServed: AREA_SERVED,
     serviceArea: AREA_SERVED,
     openingHoursSpecification: {
