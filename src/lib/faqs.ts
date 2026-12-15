@@ -57,6 +57,26 @@ export const HOME_FAQS: Faq[] = [
     q: "Do you provide site visits in Abbottabad, Mansehra and Qalandarabad?",
     a: "Yes. Site visits are arranged by appointment across our service areas. For out-of-city buyers, we can start with photos/video and then schedule a visit.",
   },
+  {
+    q: "Do you deal in property in Havelian, Nathia Gali, Murree, Naran or Kaghan?",
+    a: "Yes, we handle enquiries for these and nearby areas of Khyber Pakhtunkhwa where we can assist. Share the exact location, property type and budget on WhatsApp and we will confirm the next step.",
+  },
+  {
+    q: "Can I buy or sell a 5 marla, 10 marla or 1 kanal plot?",
+    a: "Yes. We handle residential and commercial plots of common sizes including 5 marla, 10 marla and 1 kanal, depending on availability in the area you want.",
+  },
+  {
+    q: "Do you help with commercial buildings, shops and plazas?",
+    a: "Yes. We assist with buying and selling commercial plots, shops, plazas and constructed commercial buildings, along with site visits and document guidance.",
+  },
+  {
+    q: "How can I get a price estimate for my property?",
+    a: "Send your property location, size, type and condition on WhatsApp. We provide honest market guidance based on local demand. Final price depends on market, documents and buyer/seller agreement.",
+  },
+  {
+    q: "Do you work in Jinnahabad and Jadoon Colony Abbottabad?",
+    a: "Yes. We cover Jinnahabad, Jadoon Colony, Mirpur, Jhangi Syedan, Kaghan Colony and other Abbottabad localities. Contact us with your exact requirement.",
+  },
 ];
 
 export const CONTACT_FAQS: Faq[] = [
