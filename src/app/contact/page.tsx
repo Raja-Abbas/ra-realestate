@@ -221,6 +221,9 @@ export default function ContactPage() {
               . If the line is busy, send a WhatsApp message with your name and requirement and we will get back
               to you.
             </p>
+            <p className="mt-3">
+              <a href={SITE.googleBusinessProfile} target="_blank" rel="noopener noreferrer" className="font-bold text-brand-700 underline decoration-gold-400 decoration-2 underline-offset-4">View our Google profile &amp; reviews</a>
+            </p>
           </div>
         </div>
       </section>

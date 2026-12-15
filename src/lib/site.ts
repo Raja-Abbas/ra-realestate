@@ -12,6 +12,7 @@ export const SITE = {
   hoursShort: "Open 24/7",
   addressNote:
     "We work by appointment and site visits. There is no walk-in office.",
+  googleBusinessProfile: "https://share.google/YJ0ZDKP2cXurGqYFU",
   serviceAreaLine: "Abbottabad · Mansehra · Qalandarabad",
   foundedNote: "Serving buyers and sellers across Abbottabad, Mansehra, Qalandarabad and nearby areas of Khyber Pakhtunkhwa.",
   disclaimer:

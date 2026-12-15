@@ -46,6 +46,15 @@ export default function Footer() {
                 <MapPinIcon className="h-4 w-4 text-gold-400" />
                 Appointment and site-visit based
               </p>
+              <a
+                href={SITE.googleBusinessProfile}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2.5 text-cream-100 hover:text-gold-300"
+              >
+                <span className="inline-flex h-4 w-4 items-center justify-center rounded-full bg-gold-400 text-[10px] font-bold text-brand-950">G</span>
+                Google profile & reviews
+              </a>
             </div>
           </div>
 
@@ -104,6 +113,9 @@ export default function Footer() {
         <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-cream-200/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} RA Estate Agent. All rights reserved.</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
+            <a href={SITE.googleBusinessProfile} target="_blank" rel="noopener noreferrer" className="hover:text-gold-300">
+              Google reviews
+            </a>
             <Link href="/privacy" className="hover:text-gold-300">
               Privacy
             </Link>
