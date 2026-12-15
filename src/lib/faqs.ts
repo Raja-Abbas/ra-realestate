@@ -41,6 +41,22 @@ export const HOME_FAQS: Faq[] = [
     q: "How do I start?",
     a: "Send a WhatsApp message with your name, the area you are interested in, whether you want to buy or sell, and your approximate budget or expected price. We will take it from there.",
   },
+  {
+    q: "Do you deal in plots, houses, villas and buildings?",
+    a: "Yes. RA Estate Agent helps with residential and commercial plots, houses, villas, constructed buildings, shops and commercial property in Abbottabad, Mansehra, Qalandarabad and nearby areas.",
+  },
+  {
+    q: "Can I list my property for sale?",
+    a: "Yes. Send the location, property type, size, expected price and available documents on WhatsApp. We will give honest market feedback and connect you with serious buyers.",
+  },
+  {
+    q: "Do you help buyers find the right property?",
+    a: "Yes. Share your area, budget, property type and timeline. We shortlist realistic options, arrange site visits and help you check the documents before you decide.",
+  },
+  {
+    q: "Do you provide site visits in Abbottabad, Mansehra and Qalandarabad?",
+    a: "Yes. Site visits are arranged by appointment across our service areas. For out-of-city buyers, we can start with photos/video and then schedule a visit.",
+  },
 ];
 
 export const CONTACT_FAQS: Faq[] = [

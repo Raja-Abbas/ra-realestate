@@ -29,11 +29,15 @@ import {
 } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: { absolute: "RA Estate Agent | Property in Abbottabad, Mansehra & Qalandarabad" },
+  title: { absolute: "RA Estate Agent | Buy & Sell Plots, Houses, Villas & Buildings in Abbottabad, Mansehra" },
   description:
-    "RA Estate Agent helps you buy or sell residential and commercial plots, houses, villas and buildings in Abbottabad, Mansehra and Qalandarabad. WhatsApp 0316 0539959 for site visits, market guidance and document support.",
+    "RA Estate Agent (RA Real Estate) helps you buy and sell residential and commercial plots, houses, villas, buildings and property in Abbottabad, Mansehra, Qalandarabad and nearby areas. WhatsApp 0316 0539959 for site visits, market guidance and document support.",
   keywords: [
     "RA Estate Agent",
+    "RA Real Estate",
+    "RA Real Estate Abbottabad",
+    "buy and sell property Abbottabad",
+    "buy sell plots houses villas buildings",
     "estate agent in Abbottabad",
     "real estate agent in Abbottabad",
     "property dealer in Abbottabad",
