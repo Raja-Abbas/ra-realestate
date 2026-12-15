@@ -1,9 +1,7 @@
 /**
- * Pushes every URL in the built sitemap to IndexNow (Bing, Yandex and other
- * participating engines). The key file is served from public/<KEY>.txt.
- *
- * Usage: node scripts/indexnow.mjs
- * Runs automatically as the npm "postbuild" step.
+ * Submits every URL in the built sitemap to IndexNow (Bing/Yandex and
+ * participating engines). Runs automatically as npm postbuild, which runs on
+ * every local/Netlify build (including Git-push deploys).
  */
 
 import { readFileSync } from "node:fs";
@@ -33,14 +31,21 @@ const body = JSON.stringify({
   urlList: urls,
 });
 
-try {
-  const res = await fetch("https://api.indexnow.org/indexnow", {
-    method: "POST",
-    headers: { "content-type": "application/json; charset=utf-8" },
-    body,
-  });
-  console.log(`IndexNow: submitted ${urls.length} URLs (HTTP ${res.status})`);
-  if (!res.ok) console.log(await res.text());
-} catch (error) {
-  console.log("IndexNow: submission failed, will retry next deploy:", error.message);
+const endpoints = [
+  "https://api.indexnow.org/indexnow",
+  "https://www.bing.com/indexnow",
+];
+
+for (const endpoint of endpoints) {
+  try {
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "content-type": "application/json; charset=utf-8" },
+      body,
+    });
+    console.log(`IndexNow: submitted ${urls.length} URLs to ${endpoint} (HTTP ${res.status})`);
+    if (!res.ok) console.log(await res.text());
+  } catch (error) {
+    console.log(`IndexNow: ${endpoint} failed (will retry next deploy):`, error.message);
+  }
 }
