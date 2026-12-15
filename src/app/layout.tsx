@@ -84,6 +84,9 @@ export const metadata: Metadata = {
   publisher: SITE.name,
   verification: {
     google: "63Sl9ZgPb0sqPgw74dph6U8MaWrYhhuG6ZG_YjTmpjs",
+    other: {
+      "msvalidate.01": "4C2CD9AF59F12236091C7439047445DE",
+    },
   },
   alternates: {
     canonical: "/",
