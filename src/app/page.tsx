@@ -377,14 +377,13 @@ export default function HomePage() {
               Find the right property, not just any listing
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-500">
-              Tell us the area, budget and property type. We shortlist realistic options, arrange site visits
-              and help you check the documents before you commit.
+              Want to buy a plot, house, villa or commercial property? Tell us your area, budget and requirement. When sellers share properties with RA Estate Agent, we contact suitable buyers and arrange the next step.
             </p>
             <ul className="mt-5 space-y-2.5 text-sm text-ink-700">
               {[
-                "Residential & commercial plots in Abbottabad, Mansehra and Qalandarabad",
-                "Houses, villas and constructed buildings",
-                "Site visits by appointment, including for out-of-city buyers",
+                "Plots, houses, villas and commercial property in Abbottabad, Mansehra, Qalandarabad & nearby areas",
+                "Get matched with seller-shared opportunities after confirmation",
+                "Site visits by appointment, including for overseas/out-of-city buyers",
                 "Document checklist before token money or agreement",
               ].map((item) => (
                 <li key={item} className="flex gap-2.5">
@@ -410,14 +409,13 @@ export default function HomePage() {
               Sell with clear pricing and serious enquiries
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-500">
-              Share your property details and expected price. We give honest market feedback, screen buyers
-              and coordinate viewings so you deal with serious people.
+              Want to sell your plot, house, villa or building? Contact RA Estate Agent with your property details. After confirmation, we can add your property to our website and connect you with interested buyers who contact us.
             </p>
             <ul className="mt-5 space-y-2.5 text-sm text-ink-700">
               {[
-                "Sell plots, houses, villas, shops or commercial buildings",
-                "Practical asking-price guidance based on local market",
-                "Buyer screening before viewings",
+                "Sell plot, house, villa, shop or commercial building",
+                "Send details/photos on WhatsApp ? we can add your property after confirmation",
+                "When a buyer contacts us, we share matching seller properties and arrange discussion",
                 "Support for owners living in another city or abroad",
               ].map((item) => (
                 <li key={item} className="flex gap-2.5">
