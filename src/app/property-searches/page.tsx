@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 };
 
 const groups = [
+  { title: "Featured opportunity (live)", items: ["plot for sale near Ayub Medical Complex Abbottabad","plot for sale near Mirpur Healthcare Hospital Abbottabad","empty plot for sale Mirpur Abbottabad","land near Ayub Medical College Abbottabad","plot for sale Abbottabad 3.5 crore negotiable","big plot near main road Mirpur Abbottabad","buy plot Abbottabad from Saudi Arabia","buy plot Abbottabad from UAE Oman UK","overseas Pakistani property Abbottabad","plot for sale Abbottabad Pakistan contact"] },
   { title: "High-demand property searches", items: ["property for sale in Abbottabad","plots for sale in Abbottabad","house for sale in Abbottabad","property dealer in Abbottabad","real estate agent Abbottabad","property for sale in Mansehra","plots for sale in Mansehra","house for sale in Mansehra","commercial property in Abbottabad","buy property in Abbottabad","sell property in Abbottabad","property in Qalandarabad","plots in Qalandarabad","property consultant Abbottabad","land for sale in Abbottabad","houses for sale in Abbottabad","property dealer Mansehra","real estate Abbottabad","property for sale KPK","property agent Abbottabad"] },
   { title: "Buy / sell intent searches", items: ["buy plot in Abbottabad","sell plot in Abbottabad","buy house in Mansehra","sell house in Mansehra","5 marla plot for sale Abbottabad","10 marla plot for sale Abbottabad","1 kanal plot for sale Abbottabad","commercial plot for sale Abbottabad","shop for sale in Abbottabad","house for rent or sale Abbottabad","buy villa in Abbottabad","sell commercial property Abbottabad","agricultural land Mansehra","plot for sale near Mandian Abbottabad","house for sale in Qalandarabad","buy residential plot Mansehra","sell inherited property Abbottabad","property investment Abbottabad","office or shop for sale Abbottabad","buy land in Abbottabad Tehsil"] },
   { title: "Specific buyer & seller needs", items: ["sell my house in Abbottabad","buy 5 marla house Abbottabad","sell plot in Qalandarabad","buy commercial building Mansehra","plot for sale near Ayub Medical College","house for sale in Jhangi Syedan","plot for sale in Kaghan Colony","buy home in Abbottabad Tehsil","sell shop in Abbottabad","property valuation in Abbottabad","property documents check Abbottabad","site visit for property Abbottabad","overseas Pakistani buy property Abbottabad","buy plot on installments Abbottabad area","sell land near Havelian","family house for sale Mansehra","new house for sale Abbottabad","plot dealer near Mirpur Abbottabad","commercial plaza investment Abbottabad","list my property in Mansehra"] },
@@ -48,6 +49,15 @@ export default function PropertySearchesPage() {
       </section>
 
       <section className="mx-auto mt-12 w-full max-w-6xl px-4 sm:px-6">
+        <div className="mb-6 rounded-3xl border border-gold-400/40 bg-gold-300/10 p-6">
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-gold-700">Featured opportunity</p>
+          <h2 className="mt-2 font-serif text-2xl font-semibold text-brand-900">Empty plot for sale near Ayub Medical Complex, Mirpur Abbottabad</h2>
+          <p className="mt-2 text-sm leading-relaxed text-ink-700">Around 3?5 minute walk from main road. Asking price around PKR 3.5 crore (negotiable). Contact for photos, size, and site visit.</p>
+          <div className="mt-4 flex flex-wrap gap-3">
+            <Link href="/properties/plot-near-ayub-medical-complex-mirpur-abbottabad" className="inline-flex items-center gap-2 rounded-xl bg-brand-700 px-4 py-2.5 text-sm font-bold text-cream-50 transition hover:bg-brand-800">View details <ArrowRightIcon className="h-4 w-4" /></Link>
+            <a href={waLink("Assalam o Alaikum RA Estate Agent, I am interested in the plot near Ayub Medical Complex Mirpur Abbottabad (PKR 3.5 crore). Please share details.")} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-4 py-2.5 text-sm font-bold text-brand-800 transition hover:border-brand-300"><WhatsAppIcon className="h-4 w-4" /> WhatsApp</a>
+          </div>
+        </div>
         <div className="grid gap-6 lg:grid-cols-2">
           {groups.map((group) => (
             <div key={group.title} className="surface-card p-6">

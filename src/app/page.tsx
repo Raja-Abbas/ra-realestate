@@ -305,6 +305,27 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Featured opportunity */}
+      <section className="mx-auto mt-8 w-full max-w-6xl px-4 sm:px-6">
+        <div className="rounded-3xl border border-gold-400/40 bg-gradient-to-r from-gold-300/15 to-cream-50 p-6 sm:p-8">
+          <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+            <div>
+              <p className="inline-flex rounded-full bg-brand-900 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-gold-300">Featured plot opportunity</p>
+              <h2 className="mt-3 font-serif text-2xl font-semibold text-brand-900 sm:text-3xl">Empty plot for sale near Ayub Medical Complex, Mirpur Abbottabad</h2>
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-700">Near Mirpur Healthcare Hospital / Ayub Medical Complex area, around 3?5 minute walk from main road. Asking price around <span className="font-bold text-brand-900">PKR 3.5 Crore (negotiable)</span>. Buyers from Abbottabad, anywhere in Pakistan, Saudi Arabia, UAE, Oman, UK and overseas can contact for details and site visit.</p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <Link href="/properties/plot-near-ayub-medical-complex-mirpur-abbottabad" className="inline-flex items-center gap-2 rounded-xl bg-brand-700 px-5 py-3 text-sm font-bold text-cream-50 transition hover:bg-brand-800">View plot details & photos <ArrowRightIcon className="h-4 w-4" /></Link>
+                <a href={waLink("Assalam o Alaikum RA Estate Agent, I am interested in the plot near Ayub Medical Complex Mirpur Abbottabad (PKR 3.5 crore). Please share details.")} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-5 py-3 text-sm font-bold text-brand-800 transition hover:border-brand-300"><WhatsAppIcon className="h-4 w-4" /> WhatsApp now</a>
+              </div>
+            </div>
+            <Link href="/properties/plot-near-ayub-medical-complex-mirpur-abbottabad" className="block overflow-hidden rounded-2xl border border-line bg-white shadow-sm">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/property-mirpur-1.jpg" alt="Plot for sale near Ayub Medical Complex Mirpur Abbottabad" className="aspect-[4/3] w-full object-cover transition duration-300 hover:scale-[1.02]" loading="lazy" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Services */}
       <section className="mx-auto mt-16 w-full max-w-6xl px-4 sm:px-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
@@ -682,7 +703,7 @@ export default function HomePage() {
             <div>
               <h3 className="text-sm font-bold text-brand-900">High-demand property searches</h3>
               <div className="mt-3 flex flex-wrap gap-2">
-                {["property for sale in Abbottabad","plots for sale in Abbottabad","house for sale in Abbottabad","property dealer in Abbottabad","real estate agent Abbottabad","property for sale in Mansehra","plots for sale in Mansehra","house for sale in Mansehra","commercial property in Abbottabad","buy property in Abbottabad","sell property in Abbottabad","property in Qalandarabad","plots in Qalandarabad","property consultant Abbottabad","land for sale in Abbottabad","houses for sale in Abbottabad","property dealer Mansehra","real estate Abbottabad","property for sale KPK","property agent Abbottabad"].map((t)=>(
+                {["plot for sale near Ayub Medical Complex Abbottabad","plot for sale Mirpur Abbottabad","property for sale in Abbottabad","plots for sale in Abbottabad","house for sale in Abbottabad","property dealer in Abbottabad","real estate agent Abbottabad","property for sale in Mansehra","plots for sale in Mansehra","house for sale in Mansehra","commercial property in Abbottabad","buy property in Abbottabad","sell property in Abbottabad","property in Qalandarabad","plots in Qalandarabad","property consultant Abbottabad","land for sale in Abbottabad","houses for sale in Abbottabad","property dealer Mansehra","real estate Abbottabad","property for sale KPK","property agent Abbottabad"].map((t)=>(
                   <span key={t} className="rounded-full border border-line bg-cream-50 px-3 py-1.5 text-xs font-semibold text-ink-700">{t}</span>
                 ))}
               </div>
@@ -698,7 +719,7 @@ export default function HomePage() {
             <div>
               <h3 className="text-sm font-bold text-brand-900">Specific buyer & seller needs</h3>
               <div className="mt-3 flex flex-wrap gap-2">
-                {["sell my house in Abbottabad","buy 5 marla house Abbottabad","sell plot in Qalandarabad","buy commercial building Mansehra","plot for sale near Ayub Medical College","house for sale in Jhangi Syedan","plot for sale in Kaghan Colony","buy home in Abbottabad Tehsil","sell shop in Abbottabad","property valuation in Abbottabad","property documents check Abbottabad","site visit for property Abbottabad","overseas Pakistani buy property Abbottabad","buy plot on installments Abbottabad area","sell land near Havelian","family house for sale Mansehra","new house for sale Abbottabad","plot dealer near Mirpur Abbottabad","commercial plaza investment Abbottabad","list my property in Mansehra"].map((t)=>(
+                {["sell my house in Abbottabad","buy 5 marla house Abbottabad","sell plot in Qalandarabad","buy commercial building Mansehra","plot for sale near Ayub Medical College","house for sale in Jhangi Syedan","plot for sale in Kaghan Colony","buy home in Abbottabad Tehsil","sell shop in Abbottabad","property valuation in Abbottabad","property documents check Abbottabad","site visit for property Abbottabad","overseas Pakistani buy property Abbottabad from Saudi Arabia","buy plot in Abbottabad from UAE Oman","sell land near Havelian","family house for sale Mansehra","new house for sale Abbottabad","plot dealer near Mirpur Abbottabad","commercial plaza investment Abbottabad","list my property in Mansehra"].map((t)=>(
                   <span key={t} className="rounded-full border border-line bg-cream-50 px-3 py-1.5 text-xs font-semibold text-ink-700">{t}</span>
                 ))}
               </div>
