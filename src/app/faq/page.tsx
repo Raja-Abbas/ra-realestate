@@ -189,8 +189,8 @@ export default function FaqPage() {
       </div>
 
       <section className="mx-auto mt-14 w-full max-w-6xl px-4 sm:px-6">
-        <h2 className="font-serif text-2xl font-semibold text-brand-900 sm:text-3xl">??? ?????? (Urdu / English)</h2>
-        <p className="mt-2 text-sm text-ink-500">?? ???? ?? ??????? ??? ???? ??? ?? ???? ???? You can message us in Urdu or English.</p>
+        <h2 className="font-serif text-2xl font-semibold text-brand-900 sm:text-3xl">اردو سوالات (Urdu / English)</h2>
+        <p className="mt-2 text-sm text-ink-500">آپ اردو یا انگریزی میں پیغام کر سکتے ہیں۔ You can message us in Urdu or English.</p>
         <FaqAccordion faqs={URDU_FAQS} className="mt-5" />
       </section>
 

@@ -632,7 +632,7 @@ export default function HomePage() {
           <FaqAccordion faqs={HOME_FAQS.slice(0, 8)} />
         </div>
         <div className="mt-10">
-          <h3 className="font-serif text-2xl font-semibold text-brand-900">??? ?????? (Urdu FAQs)</h3>
+          <h3 className="font-serif text-2xl font-semibold text-brand-900">اردو سوالات (Urdu FAQs)</h3>
           <p className="mt-2 text-sm text-ink-500">Simple answers in Urdu and English for common property questions.</p>
           <FaqAccordion faqs={URDU_FAQS} className="mt-5" />
         </div>
@@ -732,8 +732,8 @@ export default function HomePage() {
                 ))}
               </div>
               <div className="mt-5 rounded-2xl border border-gold-400/40 bg-gold-300/10 p-4 text-sm text-ink-700">
-                <p className="font-bold text-brand-900">???? ??? ???? ????</p>
-                <p className="mt-1">???? ????? ???????? ????????? ??? ????? ???? ???? ?? ????? ??????? ?????? ?? ????? ?? ??? ???? ??? ????: <span className="font-semibold">0316 0539959</span></p>
+                <p className="font-bold text-brand-900">پراپرٹی خریدنا یا بیچنا چاہتے ہیں؟</p>
+                <p className="mt-1">ایبٹ آباد، مانسہرہ، قلندرآباد اور قریبی علاقوں میں پلاٹ، گھر یا کمرشل پراپرٹی کی خرید و فروخت کے لیے واٹس ایپ کریں: <span className="font-semibold">0316 0539959</span></p>
               </div>
             </div>
           </div>
