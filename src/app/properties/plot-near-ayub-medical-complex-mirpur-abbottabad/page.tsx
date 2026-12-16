@@ -3,7 +3,8 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
 import JsonLd from "@/components/JsonLd";
-import { SITE, telLink } from "@/lib/site";
+import { SITE, telLink, waLink } from "@/lib/site";
+import PropertyGallery from "@/components/PropertyGallery";
 import { CheckIcon, ClockIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "@/components/icons";
 
 const title = "Around 1 Kanal Plot for Sale Near Ayub Medical Complex Mirpur Abbottabad | PKR 3.5 Crore";
@@ -33,6 +34,26 @@ export const metadata: Metadata = {
     "buy plot in Abbottabad from UAE",
     "buy plot in Abbottabad from Oman",
     "Pakistan property for overseas buyers",
+    "plot for sale near Ayub Teaching Hospital Abbottabad",
+    "Mirpur Road Abbottabad plot for sale",
+    "residential plot near Ayub Medical Complex",
+    "land for sale Abbottabad KPK",
+    "plot dealer near Ayub Medical Complex Abbottabad",
+    "best location plot Abbottabad Mirpur",
+    "plot for sale near medical college Abbottabad",
+    "Abbottabad property dealer WhatsApp",
+    "buy land in Abbottabad Pakistan",
+    "plot for sale near COMSATS Abbottabad access",
+    "Mansehra Road Mirpur Abbottabad plot",
+    "overseas Pakistani buy land Abbottabad",
+    "plot investment near hospital Abbottabad",
+    "Abbottabad real estate agent contact number",
+    "property for sale near Mandian Abbottabad",
+    "Kakul Road Abbottabad plot for sale",
+    "Havelian Abbottabad property investment",
+    "Islamabad buyers plot in Abbottabad",
+    "Peshawar buyers property Abbottabad",
+    "sell plot in Mirpur Abbottabad",
   ],
   alternates: { canonical: "/properties/plot-near-ayub-medical-complex-mirpur-abbottabad" },
   openGraph: {
@@ -100,15 +121,8 @@ export default function PlotNearAyubPage() {
       <section className="mx-auto mt-12 w-full max-w-6xl px-4 sm:px-6">
         <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
           <div>
-            <div className="grid gap-4 sm:grid-cols-2">
-              {images.map((img) => (
-                <div key={img.src} className="overflow-hidden rounded-2xl border border-line bg-cream-100">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={img.src} alt={img.alt} className="aspect-[4/3] w-full object-cover" loading="lazy" />
-                </div>
-              ))}
-            </div>
-            <p className="mt-3 text-xs text-ink-500">Photos shared for this opportunity. Contact us to confirm exact size, boundaries, access, and on-ground details.</p>
+            <PropertyGallery images={images} />
+            <p className="mt-3 text-xs text-ink-500">Photos shared for this opportunity. Click any photo to enlarge. Contact us to confirm exact size, boundaries, access, and on-ground details.</p>
           </div>
 
           <div className="surface-card p-6">
@@ -178,6 +192,19 @@ export default function PlotNearAyubPage() {
               <p className="mt-3 text-sm leading-relaxed text-ink-500">{faq.a}</p>
             </details>
           ))}
+        </div>
+      </section>
+
+      <section className="mx-auto mt-14 w-full max-w-6xl px-4 sm:px-6">
+        <div className="rounded-3xl border border-line bg-white p-6 sm:p-8">
+          <p className="eyebrow">Want to sell or buy a plot?</p>
+          <h2 className="mt-3 font-serif text-2xl font-semibold text-brand-900">Share your property details with RA Estate Agent</h2>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-600">If you want to sell a plot, house, or commercial property in Abbottabad, Mansehra, Qalandarabad or nearby areas, send your details on WhatsApp. After confirmation, we can add your property details on our website for interested buyers to see. If you want to buy, send your requirement and we will contact you.</p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <a href={waLink("Assalam o Alaikum RA Estate Agent, I want to sell/list my property. Area: ____. Property type: ____. Size: ____. Demand/price: ____. Please guide me.")} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl bg-brand-700 px-5 py-3 text-sm font-bold text-cream-50 transition hover:bg-brand-800"><WhatsAppIcon className="h-4 w-4" /> Send property details</a>
+            <Link href="/list-your-property" className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-5 py-3 text-sm font-bold text-brand-800 transition hover:border-brand-300">List your property</Link>
+            <Link href="/buyer-requirements" className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-5 py-3 text-sm font-bold text-brand-800 transition hover:border-brand-300">I want to buy</Link>
+          </div>
         </div>
       </section>
 
