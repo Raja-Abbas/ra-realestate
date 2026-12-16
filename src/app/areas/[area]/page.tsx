@@ -183,7 +183,7 @@ export default async function AreaPage({ params }: { params: Promise<Params> }) 
             <section className="mt-10 rounded-2xl border border-gold-400/40 bg-gold-300/10 p-5 sm:p-6">
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-gold-700">Current opportunity</p>
               <h2 className="mt-2 font-serif text-2xl font-semibold text-brand-900">Plot for sale near Ayub Medical Complex</h2>
-              <p className="mt-2 text-sm leading-relaxed text-ink-700">Empty plot near Mirpur Healthcare Hospital / Ayub Medical Complex area, around 3?5 minute walk from main road. Asking price around PKR 3.5 crore (negotiable).</p>
+              <p className="mt-2 text-sm leading-relaxed text-ink-700">Empty plot (around 1 kanal or above, confirm exact size) near Mirpur Healthcare Hospital / Ayub Medical Complex, about 5 minute walk from Mirpur Road with normal car access. Asking around PKR 3.5 crore (negotiable).</p>
               <Link href="/properties/plot-near-ayub-medical-complex-mirpur-abbottabad" className="mt-4 inline-flex items-center gap-2 rounded-xl bg-brand-700 px-4 py-2.5 text-sm font-bold text-cream-50 transition hover:bg-brand-800">View plot details <ArrowRightIcon className="h-4 w-4" /></Link>
             </section>
           )}

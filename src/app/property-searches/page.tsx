@@ -52,7 +52,7 @@ export default function PropertySearchesPage() {
         <div className="mb-6 rounded-3xl border border-gold-400/40 bg-gold-300/10 p-6">
           <p className="text-xs font-bold uppercase tracking-[0.14em] text-gold-700">Featured opportunity</p>
           <h2 className="mt-2 font-serif text-2xl font-semibold text-brand-900">Empty plot for sale near Ayub Medical Complex, Mirpur Abbottabad</h2>
-          <p className="mt-2 text-sm leading-relaxed text-ink-700">Around 3?5 minute walk from main road. Asking price around PKR 3.5 crore (negotiable). Contact for photos, size, and site visit.</p>
+          <p className="mt-2 text-sm leading-relaxed text-ink-700">Around 1 kanal or above (confirm exact size). About 5 minute walk from Mirpur Road, normal car access. Asking around PKR 3.5 crore (negotiable). Contact for photos and site visit.</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link href="/properties/plot-near-ayub-medical-complex-mirpur-abbottabad" className="inline-flex items-center gap-2 rounded-xl bg-brand-700 px-4 py-2.5 text-sm font-bold text-cream-50 transition hover:bg-brand-800">View details <ArrowRightIcon className="h-4 w-4" /></Link>
             <a href={waLink("Assalam o Alaikum RA Estate Agent, I am interested in the plot near Ayub Medical Complex Mirpur Abbottabad (PKR 3.5 crore). Please share details.")} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-4 py-2.5 text-sm font-bold text-brand-800 transition hover:border-brand-300"><WhatsAppIcon className="h-4 w-4" /> WhatsApp</a>
