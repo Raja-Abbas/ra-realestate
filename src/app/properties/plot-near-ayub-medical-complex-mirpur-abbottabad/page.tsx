@@ -137,7 +137,7 @@ export default function PlotNearAyubPage() {
               <a href={telLink()} className="inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-white px-5 py-3.5 text-sm font-bold text-brand-800 transition hover:border-brand-300"><PhoneIcon className="h-4 w-4" /> Call {SITE.phoneDisplay}</a>
               <a href="https://www.google.com/maps?q=34.20781042838072,73.24844630181329" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-cream-50 px-5 py-3 text-sm font-semibold text-brand-800 transition hover:bg-white"><MapPinIcon className="h-4 w-4" /> Open map location</a>
             </div>
-            <p className="mt-4 text-xs leading-relaxed text-ink-500">Important: please independently verify ownership/title documents, boundaries, access, utilities, and exact size before any payment. Site visits are by appointment.</p>
+            <p className="mt-4 text-xs leading-relaxed text-ink-500">For further discussion or to show interest, contact us on WhatsApp/call. Please independently verify ownership/title documents, boundaries, access, utilities, and exact size before any payment. Site visits are by appointment.</p>
           </div>
         </div>
       </section>

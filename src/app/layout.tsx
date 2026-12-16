@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MobileCta from "@/components/MobileCta";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
+import ChatWidget from "@/components/ChatWidget";
 import { GoogleTagManager, GoogleTagManagerNoScript } from "@/components/GoogleTagManager";
 import JsonLd from "@/components/JsonLd";
 import { realEstateAgentSchema, websiteSchema } from "@/lib/schema";
@@ -150,6 +151,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <div className="h-16 md:hidden" aria-hidden />
         <MobileCta />
         <FloatingWhatsApp />
+        <ChatWidget />
         <JsonLd data={[realEstateAgentSchema(), websiteSchema()]} />
         <GoogleTagManager />
       </body>
