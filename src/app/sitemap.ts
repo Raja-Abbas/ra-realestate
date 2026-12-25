@@ -4,7 +4,7 @@ import { GUIDES } from "@/lib/guides";
 import { SERVICES } from "@/lib/services";
 import { SITE } from "@/lib/site";
 
-const LASTMOD = new Date("2026-12-13T00:00:00.000Z");
+const LASTMOD = new Date("2026-12-26T00:00:00.000Z");
 
 export const dynamic = "force-static";
 
