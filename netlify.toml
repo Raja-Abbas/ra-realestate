@@ -5,6 +5,11 @@
 [build.environment]
   NODE_VERSION = "22"
 
+
+[[edge_functions]]
+  path = "/sitemap.xml"
+  function = "sitemap-lastmod"
+
 [[headers]]
   for = "/*"
   [headers.values]
